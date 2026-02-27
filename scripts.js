@@ -9,31 +9,37 @@ function loadComponents() {
     <nav>
         <a href="index.html">
             <div class="logo">
-                <img src="images/the-amazing-conf-logo-blue-transparent.png" alt="Conference Logo" height="60px">
+                <span style="font-size:1.4rem;font-weight:700;color:var(--primary);">RIVF 2026</span>
             </div>
         </a>
         <ul class="main__ul">
             <li><a href="index.html">Home</a></li>
-            <li><a href="dates.html">Important Dates</a></li>
-            <li><a href="#">Calls</a>
+            <li><a href="committee.html">Committee</a></li>
+            <li><a href="#">Authors</a>
                 <ul class="dropdown">
-                    <li><a href="#">Track 1</a></li>
-                    <li><a href="#">Track 2</a></li>
-                    <li><a href="#">Track 3</a></li>
+                    <li><a href="call-for-papers.html">Call for Papers</a></li>
+                    <li><a href="call-for-special-sessions.html">Call for Special Sessions</a></li>
+                    <li><a href="presentation-guidelines.html">Presentation Guidelines</a></li>
+                    <li><a href="camera-ready.html">Camera-Ready Submission</a></li>
                 </ul>
             </li>
-            <li><a href="#">Submissions</a></li>
-            <li><a href="#">Venue/Local</a>
-            <ul class="dropdown">
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="#">Item 2</a></li>
-                <li><a href="#">Item 3</a></li>
-            </ul>
+            <li><a href="#">Program</a>
+                <ul class="dropdown">
+                    <li><a href="#">Program</a></li>
+                    <li><a href="#">Keynote Speakers</a></li>
+                    <li><a href="#">Tutorials</a></li>
+                    <li><a href="#">Session Chair Guidelines</a></li>
+                </ul>
             </li>
-            <li><a href="#">Organization</a></li>
-            <li><a href="#">Program</a></li>
-            <li><a href="#">Sponsoring</a></li>
-            <li><a href="#" class="link-btn">Registration</a></li>
+            <li><a href="#">Registration</a></li>
+            <li><a href="#">Venue/Travel</a>
+                <ul class="dropdown">
+                    <li><a href="#">Conference Venue</a></li>
+                    <li><a href="#">Accommodation</a></li>
+                    <li><a href="#">Information</a></li>
+                </ul>
+            </li>
+            <li><a href="#" class="link-btn">Register</a></li>
         </ul>
     </nav>
     <div id='menu' class='box-icon'><i class='bx bx-menu'></i></div>
@@ -42,7 +48,8 @@ function loadComponents() {
 
     footer = `
     <footer>
-        <p>© Copyright 2025. Conferece Website Template - Designed by <a href="https://github.com/nahimsouza/conference-website/">nahimsouza</a>. MIT License.</p>
+        <p>RIVF 2026 &nbsp;|&nbsp; December 18–20, 2026 &nbsp;|&nbsp; Hanoi, Vietnam &nbsp;|&nbsp; Hosted by VinUniversity &nbsp;|&nbsp; <a href="http://www.rivf2026.org">www.rivf2026.org</a></p>
+        <p style="margin-top:0.4rem;font-size:0.8rem;">© 2026 RIVF 2026 Organizing Committee. All rights reserved.</p>
     </footer>
     `
 

@@ -2,9 +2,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Lexend', sans-serif;
-    font-size: 15px;
-    color: #3a3a3a;
+    font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+    font-size: 16px;
+    color: #1e293b;
 }
 
 html {
@@ -62,7 +62,7 @@ nav ul li a:hover {
 }
 
 .link-btn {
-    background-color: #0092f6;
+    background-color: #2563eb;
     color: #fff;
     font-weight: bold;
     border-radius: 5px;
@@ -71,7 +71,7 @@ nav ul li a:hover {
 }
 
 .link-btn:hover {
-    background-color: #0073c0;
+    background-color: #1d4ed8;
 }
 
 /* Dropdown Menu */
@@ -108,7 +108,7 @@ nav ul li:hover>ul.dropdown {
 
 footer {
     height: 40px;
-    background: #3a3a3a;
+    background: #0f172a;
     font-weight: 400;
     display: flex;
     justify-content: space-around;
@@ -139,7 +139,7 @@ footer a, footer p  {
 
 .news a,
 .text-page a {
-    color: #f97c00;
+    color: #2563eb;
 }
 
 main {
@@ -151,7 +151,7 @@ main {
 
 .cover {
     display: flex;
-    height: calc(100vh - 90px); /* subtract menu height */
+    height: 50vh;
     align-items: center;
     justify-content: left;
     padding-left: 25px;
@@ -174,23 +174,23 @@ main {
 }
 
 .content {
-    background-color: rgb(247, 251, 255);
+    background-color: #f0f4ff;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    height: calc(100vh - 90px - 40px); /* Subtract header and footer */
+    height: auto;
     padding: 45px 0px;
 }
 
 .content-left {
-    height: 100%;
+    height: auto;
     display: flex;
     width: 55%;
     margin-right: 20px;
 }
 
 .content-right {
-    height: 100%;
+    height: auto;
     display: flex;
     width: 30%;
 }
@@ -204,9 +204,8 @@ main {
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.1), 0 2px 10px 0 rgba(0, 0, 0, 0.1);
     border-radius: 5px;
 
-    /* Scroll */
     flex: 1;
-    overflow-y: auto;
+    overflow-y: visible;
 }
 
 .content-text p {
@@ -243,19 +242,19 @@ main {
 
 main h1 {
     font-size: 48px;
-    color: #f97c00;
+    color: #2563eb;
 }
 
 main h2 {
     font-size: 26px;
-    color: #142a3a;
+    color: #0f172a;
     font-weight: 800;
     margin: 8px 0px;
 }
 
 main h3 {
     font-size: 20px;
-    color: #1d3d55;
+    color: #1e3a5f;
     font-weight: 600;
     margin: 8px 0px;
 }
@@ -287,7 +286,7 @@ main p {
     padding: 10px 15px;
     margin-top: 20px;
     margin-bottom: 8px;
-    background: #0092f6;
+    background: #2563eb;
     color: #fff;
     outline: none;
     border: none;
@@ -344,8 +343,12 @@ main p {
     display: flex;
     justify-content: left;
 }
-.table tr{
+.table tr {
     line-height: 30px;
+    border-bottom: 1px solid #e5e5e5;
+}
+.table tr:last-child {
+    border-bottom: none;
 }
 
 .content-group {
