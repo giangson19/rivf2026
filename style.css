@@ -339,16 +339,19 @@ main p {
     margin: 15px 0px;
 }
 
+.table {
+    border-collapse: collapse;
+    width: 100%;
+}
 .table th {
-    display: flex;
-    justify-content: left;
+    text-align: left;
 }
 .table tr {
     line-height: 30px;
     border-bottom: 1px solid #e5e5e5;
 }
 .table tr:last-child {
-    border-bottom: none;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .content-group {
