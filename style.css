@@ -388,40 +388,72 @@ main p {
     display: none;
 }
 
+/* Tablet and below */
 @media only screen and (max-width: 1024px) {
     nav {
         position: relative;
         flex-direction: column;
     }
-    
+
     .box-icon {
         display: flex;
-        top: 10px;
+        position: absolute;
+        top: 50%;
         right: 20px;
+        transform: translateY(-50%);
+        cursor: pointer;
     }
-    
+
     nav ul {
-        background-color: #fafafa;
+        background-color: #fcfcfc;
         display: none;
-        position: fixed;
-        top: 60px;
-        right: 50px;
-        width: 180px;
-        padding: 6px;
+        position: absolute;
+        top: 100%;
+        right: 10px;
+        width: 220px;
+        padding: 8px 0;
         border-radius: 5px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        flex-direction: column;
     }
 
     .showmenu {
-        display: block;
-        color: whitesmoke;
+        display: flex !important;
+        flex-direction: column;
     }
 
     nav ul li {
-        padding: 2% 0;
+        padding: 0;
+        margin: 0;
     }
 
     nav ul li a {
         color: #222;
+        padding: 10px 20px;
+    }
+
+    /* Make dropdowns work inline in mobile menu */
+    nav ul li ul.dropdown {
+        position: static;
+        box-shadow: none;
+        padding: 0;
+        background-color: #f5f5f5;
+        display: none;
+    }
+
+    nav ul li:hover > ul.dropdown,
+    nav ul li:focus-within > ul.dropdown {
+        display: block;
+    }
+
+    nav ul li ul.dropdown li {
+        width: 100%;
+    }
+
+    nav ul li ul.dropdown li a {
+        padding-left: 35px;
+        font-size: 14px;
     }
 
     main h1 {
@@ -432,17 +464,25 @@ main p {
         font-size: 20px;
     }
 
+    .cover {
+        height: auto;
+        min-height: 40vh;
+        padding: 25px;
+    }
+
     .cover-content {
         max-width: 90%;
     }
-    
+
     .content-box-small {
         width: 100%;
     }
 
     .content {
         flex-direction: column;
+        align-items: center;
         height: auto;
+        padding: 25px 0;
     }
 
     .content-left {
@@ -455,4 +495,145 @@ main p {
         margin: 10px 0;
     }
 
+    .sponsors div {
+        width: 90%;
+    }
+
+    .sponsors img {
+        width: 30%;
+    }
+
+    .content-group img {
+        height: 35vh;
+    }
+
+    .text-page {
+        width: 90%;
+    }
+
+    /* Make tables scrollable */
+    .table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    footer {
+        height: auto;
+        padding: 10px 15px;
+        flex-direction: column;
+    }
+}
+
+/* Phone */
+@media only screen and (max-width: 768px) {
+    header {
+        height: 70px;
+    }
+
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    main {
+        min-height: calc(100vh - 70px - 40px);
+    }
+
+    main h1 {
+        font-size: 26px;
+    }
+
+    main h2 {
+        font-size: 18px;
+    }
+
+    main h3 {
+        font-size: 17px;
+    }
+
+    .cover {
+        padding: 20px 15px;
+    }
+
+    .cover-content {
+        max-width: 100%;
+        padding: 16px;
+    }
+
+    .cover-content p {
+        font-size: 13px;
+    }
+
+    .content {
+        padding: 20px 0;
+    }
+
+    .content-left,
+    .content-right {
+        width: 95%;
+    }
+
+    .sponsors h3 {
+        font-size: 24px;
+    }
+
+    .sponsors div {
+        width: 95%;
+        justify-content: center;
+    }
+
+    .sponsors img {
+        width: 40%;
+        margin: 15px 10px;
+    }
+
+    .text-page {
+        width: 95%;
+        margin: 20px 0;
+    }
+
+    .text-page h1 {
+        font-size: 24px;
+    }
+
+    .text-page h2 {
+        font-size: 20px;
+    }
+
+    .content-group img {
+        height: 30vh;
+    }
+}
+
+/* Small phone */
+@media only screen and (max-width: 480px) {
+    main h1 {
+        font-size: 22px;
+    }
+
+    main h2 {
+        font-size: 16px;
+    }
+
+    nav ul li a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .link-btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .sponsors img {
+        width: 45%;
+    }
+
+    .content-group img {
+        height: 25vh;
+    }
+
+    footer p, footer a {
+        font-size: 10px;
+    }
 }

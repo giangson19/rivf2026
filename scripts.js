@@ -12,6 +12,7 @@ function loadComponents() {
                 <span style="font-size:1.4rem;font-weight:700;color:var(--primary);">RIVF 2026</span>
             </div>
         </a>
+        <div id='menu' class='box-icon'><i class='bx bx-menu'></i></div>
         <ul class="main__ul">
             <li><a href="index.html">Home</a></li>
             <li><a href="committee.html">Committee</a></li>
@@ -42,7 +43,6 @@ function loadComponents() {
             <li><a href="#" class="link-btn">Register</a></li>
         </ul>
     </nav>
-    <div id='menu' class='box-icon'><i class='bx bx-menu'></i></div>
     </header>
     `
 
