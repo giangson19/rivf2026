@@ -352,6 +352,19 @@ main p {
 .text-page h1 {
     margin: 25px 0px;
     font-size: 32px;
+    text-align: center;
+}
+
+.page-meta {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e3a5f;
+    background-color: #e8f0fe;
+    border: 1px solid #bfcfea;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin: 0 auto 20px auto;
 }
 
 .text-page h2 {
