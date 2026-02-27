@@ -24,23 +24,23 @@ function loadComponents() {
                     <li><a href="camera-ready.html">Camera-Ready Submission</a></li>
                 </ul>
             </li>
-            <li><a href="#">Program</a>
+            <li><a href="program.html">Program</a>
                 <ul class="dropdown">
-                    <li><a href="#">Program</a></li>
-                    <li><a href="#">Keynote Speakers</a></li>
-                    <li><a href="#">Tutorials</a></li>
-                    <li><a href="#">Session Chair Guidelines</a></li>
+                    <li><a href="program.html">Program</a></li>
+                    <li><a href="keynote-speakers.html">Keynote Speakers</a></li>
+                    <li><a href="tutorials.html">Tutorials</a></li>
+                    <li><a href="session-chair-guidelines.html">Session Chair Guidelines</a></li>
                 </ul>
             </li>
-            <li><a href="#">Registration</a></li>
-            <li><a href="#">Venue/Travel</a>
+            <li><a href="registration.html">Registration</a></li>
+            <li><a href="venue.html">Venue/Travel</a>
                 <ul class="dropdown">
-                    <li><a href="#">Conference Venue</a></li>
-                    <li><a href="#">Accommodation</a></li>
-                    <li><a href="#">Information</a></li>
+                    <li><a href="venue.html">Conference Venue</a></li>
+                    <li><a href="accommodation.html">Accommodation</a></li>
+                    <li><a href="information.html">Information</a></li>
                 </ul>
             </li>
-            <li><a href="#" class="link-btn">Register</a></li>
+            <li><a href="registration.html" class="link-btn">Register</a></li>
         </ul>
     </nav>
     </header>
