@@ -225,6 +225,17 @@ main {
     overflow-y: visible;
 }
 
+.content-text h3,
+.content-text h4 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+
+.conference-title {
+    color: #2563eb;
+}
+
 .content-text ul {
     padding-left: 2rem;
 }
@@ -361,6 +372,18 @@ main p {
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.1), 0 2px 10px 0 rgba(0, 0, 0, 0.1);
     border-radius: 5px;
     margin: 15px 0px;
+}
+
+.content-box ol {
+    padding-left: 1.5rem;
+    margin-left: 0.5rem;
+}
+
+.content-box h3,
+.content-box h4 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
 }
 
 .code-block {
