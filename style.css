@@ -135,6 +135,8 @@ footer a, footer p  {
 .news li {
     margin: 10px 0px;
     text-decoration: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
 }
 
 .news a,
@@ -153,24 +155,39 @@ main {
     display: flex;
     height: 50vh;
     align-items: center;
-    justify-content: left;
-    padding-left: 25px;
-    background-image: url("images/gallery/saopaulo1.jpg");
+    justify-content: center;
+    padding: 25px;
+    background-image: url("images/gallery/vinuni_img.png");
     background-position: center;
     background-size: cover;
     width: 100%;
 }
 
 .cover-content {
-    max-width: 50%;
-    padding: 22px 22px;
-    background-color: rgba(255, 255, 255, 0.85);
+    max-width: 70%;
+    padding: 30px 35px;
+    background-color: rgba(255, 255, 255, 0.88);
     border-radius: 5px;
 
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.cover-date {
+    font-size: 28px;
+    font-weight: 700;
+    color: #dc2626;
+    margin-bottom: 4px;
+}
+
+.cover-location {
+    font-size: 20px;
+    font-weight: 500;
+    color: #1e3a5f;
+    margin-bottom: 10px;
 }
 
 .content {
@@ -208,8 +225,13 @@ main {
     overflow-y: visible;
 }
 
-.content-text p {
-    
+.content-text ul {
+    padding-left: 2rem;
+}
+
+.content-text li {
+    line-height: 25px;
+    padding: 2px 0;
 }
 
 .sponsors {
@@ -223,9 +245,11 @@ main {
 
 .sponsors div {
     display: flex;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    width: 60%;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 40px;
+    width: auto;
 }
 
 .sponsors h3 {
@@ -234,10 +258,10 @@ main {
 }
 
 .sponsors img {
-    width: 20%;
-    max-height: 60px;
-    max-width: 200px;
-    margin: 25px 20px;
+    width: 180px;
+    height: 80px;
+    margin: 20px 25px;
+    object-fit: contain;
 }
 
 main h1 {
@@ -337,6 +361,24 @@ main p {
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.1), 0 2px 10px 0 rgba(0, 0, 0, 0.1);
     border-radius: 5px;
     margin: 15px 0px;
+}
+
+.code-block {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    padding: 18px 22px;
+    border-radius: 6px;
+    font-family: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-x: auto;
+    margin: 10px 0;
+}
+
+.code-block code {
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
 }
 
 .table {
@@ -477,6 +519,14 @@ main p {
         max-width: 90%;
     }
 
+    .cover-date {
+        font-size: 24px;
+    }
+
+    .cover-location {
+        font-size: 18px;
+    }
+
     .content-box-small {
         width: 100%;
     }
@@ -563,8 +613,12 @@ main p {
         padding: 16px;
     }
 
-    .cover-content p {
-        font-size: 13px;
+    .cover-date {
+        font-size: 20px;
+    }
+
+    .cover-location {
+        font-size: 16px;
     }
 
     .content {
