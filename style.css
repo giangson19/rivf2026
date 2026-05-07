@@ -533,13 +533,15 @@ main p {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+  color: #ffffff;
 }
 
 .dates-card-header .tentative {
   font-size: 0.78rem;
   font-weight: 400;
-  opacity: 0.88;
   font-style: italic;
+  color: #fde68a;
+  opacity: 1;
 }
 
 .dates-card .table {
@@ -570,8 +572,8 @@ main p {
 
 .dates-card .table td.text-end {
   text-align: right;
-  font-weight: 700;
-  color: #b91c1c;
+  font-weight: 400;
+  color: #1f2a44;
 }
 
 .content-group {
