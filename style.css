@@ -18,6 +18,14 @@ html {
   top: 0;
   position: sticky;
   z-index: 1100;
+  min-height: 70px;
+  background-color: #fcfcfc;
+}
+
+.cover-banner-placeholder {
+  width: 100%;
+  aspect-ratio: 96 / 25;
+  background-color: #f1f5f9;
 }
 
 header {
@@ -952,6 +960,9 @@ main p {
 @media only screen and (max-width: 768px) {
   header {
     height: 60px;
+  }
+  #header {
+    min-height: 60px;
   }
 
   .cover-cta {

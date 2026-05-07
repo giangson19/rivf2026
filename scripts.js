@@ -3,6 +3,19 @@ function loadComponents() {
   // and insert it into the proper divs (based on their IDs)
   // to avoid duplication across multiple pages.
 
+  // Preload the cover banner image as early as possible to avoid layout jank
+  // when navigating between pages (the script is `defer`, but the link tag is
+  // queued by the browser as soon as we attach it to <head>).
+  if (!document.querySelector('link[data-preload="cover-banner"]')) {
+    const preload = document.createElement("link");
+    preload.rel = "preload";
+    preload.as = "image";
+    preload.href = "images/cover/banner.jpg";
+    preload.setAttribute("fetchpriority", "high");
+    preload.dataset.preload = "cover-banner";
+    document.head.appendChild(preload);
+  }
+
   header = `
     <header>
     <nav>
@@ -72,6 +85,11 @@ function loadComponents() {
       }
         <img
           src="images/cover/banner.jpg"
+          width="9600"
+          height="2500"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
           alt="RIVF 2026 — The 20th International Conference on Computing and Communication Technologies, December 18–20, 2026, VinUniversity, Hanoi, Vietnam"
         />
       ${isHome ? `</a>` : `</span>`}
