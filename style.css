@@ -233,6 +233,8 @@ main {
 .content-right {
   height: auto;
   display: flex;
+  flex-direction: column;
+  gap: 20px;
   width: 30%;
 }
 
@@ -276,16 +278,6 @@ main {
   justify-content: center;
   padding: 45px 0px;
   background-color: #f0f4ff;
-}
-
-.content-narrow {
-  display: flex;
-  justify-content: center;
-  padding: 30px 0;
-}
-
-.content-narrow > * {
-  width: 87%;
 }
 
 .about-host-content {
@@ -519,7 +511,7 @@ main p {
 /* Important Dates highlight card */
 .dates-card {
   width: 100%;
-  margin: 18px 0 32px;
+  margin: 0 0 8px;
   background: #fff;
   border-radius: 8px;
   overflow: hidden;
@@ -527,6 +519,10 @@ main p {
     0 4px 12px rgba(37, 99, 235, 0.08),
     0 2px 6px rgba(0, 0, 0, 0.06);
   border: 1px solid #e1e7ef;
+}
+
+.text-page .dates-card {
+  margin: 18px 0 32px;
 }
 
 .dates-card-header {
