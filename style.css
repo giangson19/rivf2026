@@ -174,8 +174,6 @@ main {
 }
 
 .cover-banner {
-  position: relative;
-  z-index: 0;
   display: block;
   width: 100%;
   line-height: 0;
@@ -194,49 +192,46 @@ main {
   height: auto;
 }
 
+.cover-cta-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: -28px;
+  margin-bottom: 8px;
+  z-index: 1;
+}
+
 .cover-cta {
-  position: absolute;
-  left: 50%;
-  bottom: 8%;
-  transform: translateX(-50%);
-  z-index: 2;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 14px 32px;
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1.5px solid rgba(255, 255, 255, 0.7);
-  border-radius: 999px;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  gap: 8px;
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 5px;
+  padding: 12px 26px;
   text-decoration: none;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  box-shadow:
+    0 4px 12px rgba(37, 99, 235, 0.35),
+    0 2px 6px rgba(0, 0, 0, 0.15);
   transition:
-    background 0.2s ease,
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .cover-cta::after {
   content: "\2192";
-  font-size: 1.05rem;
   transition: transform 0.2s ease;
 }
 
 .cover-cta:hover {
-  background: #ffffff;
-  color: #1e3a8a;
-  transform: translateX(-50%) translateY(-2px);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
 }
 
 .cover-cta:hover::after {
-  transform: translateX(4px);
+  transform: translateX(3px);
 }
 
 .cover-content {
