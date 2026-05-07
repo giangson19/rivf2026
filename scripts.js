@@ -57,8 +57,33 @@ function loadComponents() {
   document.getElementById("header").innerHTML = header;
   document.getElementById("footer").innerHTML = footer;
 
-  // Mark active nav item based on current page
+  // Detect current page (used for banner CTA + active-nav highlighting below)
   const path = window.location.pathname.split("/").pop() || "index.html";
+
+  // Inject the cover banner at the top of <main> on every page that has one.
+  // Show the "Learn More" CTA only on the home page (it scrolls to #content).
+  const isHome = path === "index.html";
+  const bannerHTML = `
+    <div class="cover-banner">
+      ${
+        isHome
+          ? `<a href="#content" class="cover-banner-link">`
+          : `<span class="cover-banner-link">`
+      }
+        <img
+          src="images/cover/banner.jpg"
+          alt="RIVF 2026 — The 20th International Conference on Computing and Communication Technologies, December 18–20, 2026, VinUniversity, Hanoi, Vietnam"
+        />
+      ${isHome ? `</a>` : `</span>`}
+      ${isHome ? `<a class="cover-cta" href="#content">Learn More</a>` : ``}
+    </div>
+  `;
+  const mainEl = document.querySelector("main");
+  if (mainEl && !mainEl.querySelector(".cover-banner")) {
+    mainEl.insertAdjacentHTML("afterbegin", bannerHTML);
+  }
+
+  // Mark active nav item based on current page
   // Map sub-pages to their parent menu group so the parent stays highlighted
   const groupMap = {
     "call-for-papers.html": "Authors",
