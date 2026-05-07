@@ -760,13 +760,19 @@ main p {
 
 @media only screen and (max-width: 768px) {
   .member-grid {
-    grid-template-columns: repeat(auto-fit, 140px);
+    grid-template-columns: repeat(3, 1fr);
     justify-content: center;
-    gap: 18px 10px;
+    gap: 16px 8px;
   }
   .member-avatar {
-    width: 110px;
-    height: 110px;
+    width: 90px;
+    height: 90px;
+  }
+  .member-name {
+    font-size: 0.82rem;
+  }
+  .member-affil {
+    font-size: 0.74rem;
   }
 }
 
