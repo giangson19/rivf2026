@@ -506,6 +506,74 @@ main p {
   border-bottom: 1px solid #e5e5e5;
 }
 
+/* Important Dates highlight card */
+.dates-card {
+  width: fit-content;
+  max-width: 100%;
+  margin: 18px 0 32px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 12px rgba(37, 99, 235, 0.08),
+    0 2px 6px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e1e7ef;
+}
+
+.dates-card-header {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  color: #fff;
+  padding: 14px 22px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.dates-card-header .label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dates-card-header .tentative {
+  font-size: 0.78rem;
+  font-weight: 400;
+  opacity: 0.88;
+  font-style: italic;
+}
+
+.dates-card .table {
+  margin: 0;
+}
+
+.dates-card .table th,
+.dates-card .table td {
+  padding: 0.7rem 1.5rem;
+}
+
+.dates-card .table tr {
+  border-bottom: 1px solid #eef2f7;
+}
+
+.dates-card .table tr:last-child {
+  border-bottom: none;
+}
+
+.dates-card .table tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.dates-card .table th {
+  color: #1f2a44;
+  font-weight: 500;
+}
+
+.dates-card .table td.text-end {
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
 .content-group {
   display: flex;
   justify-content: space-evenly;
@@ -546,27 +614,6 @@ main p {
 
 .box-icon {
   display: none;
-}
-
-/* Important Dates band on home page (under hero) */
-.key-dates-band {
-  width: 100%;
-  background-color: #fafafa;
-  padding: 28px 20px;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.key-dates-band .key-dates-inner {
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.key-dates-band h2 {
-  margin: 0 0 12px 0;
-}
-
-.key-dates-band .table {
-  background-color: #fff;
 }
 
 /* Committee / member cards */
