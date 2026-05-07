@@ -421,8 +421,8 @@ main {
 }
 
 .sponsors img {
-  width: 180px;
-  height: 80px;
+  width: auto;
+  height: 70px;
   margin: 20px 25px;
   object-fit: contain;
 }
@@ -914,7 +914,8 @@ main p {
   }
 
   .sponsors img {
-    width: 30%;
+    width: auto;
+    height: 60px;
   }
 
   .content-group img {
@@ -1010,7 +1011,8 @@ main p {
   }
 
   .sponsors img {
-    width: 40%;
+    width: auto;
+    height: 50px;
     margin: 15px 10px;
   }
 
@@ -1053,7 +1055,8 @@ main p {
   }
 
   .sponsors img {
-    width: 45%;
+    width: auto;
+    height: 42px;
   }
 
   .content-group img {
