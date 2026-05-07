@@ -30,7 +30,8 @@ header {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 1100;
 }
 
@@ -196,9 +197,46 @@ main {
 .cover-cta {
   position: absolute;
   left: 50%;
-  bottom: 6%;
+  bottom: 8%;
   transform: translateX(-50%);
   z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cover-cta::after {
+  content: "\2192";
+  font-size: 1.05rem;
+  transition: transform 0.2s ease;
+}
+
+.cover-cta:hover {
+  background: #ffffff;
+  color: #1e3a8a;
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+}
+
+.cover-cta:hover::after {
+  transform: translateX(4px);
 }
 
 .cover-content {
