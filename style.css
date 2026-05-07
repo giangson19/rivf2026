@@ -813,6 +813,14 @@ main p {
     margin: 10px 0;
   }
 
+  .about-host {
+    padding: 25px 0;
+  }
+
+  .about-host-content {
+    width: 90%;
+  }
+
   .sponsors div {
     width: 90%;
   }
@@ -892,6 +900,14 @@ main p {
 
   .content-left,
   .content-right {
+    width: 95%;
+  }
+
+  .about-host {
+    padding: 20px 0;
+  }
+
+  .about-host-content {
     width: 95%;
   }
 
