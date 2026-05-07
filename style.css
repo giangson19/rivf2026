@@ -276,6 +276,11 @@ main {
   padding-left: 2rem;
 }
 
+.content-text ul.news {
+  padding-left: 0;
+  list-style: none;
+}
+
 .content-text li {
   line-height: 25px;
   padding: 2px 0;
