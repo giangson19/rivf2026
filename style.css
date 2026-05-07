@@ -240,7 +240,6 @@ main {
   height: auto;
   display: flex;
   flex-direction: column;
-  gap: 20px;
   width: 30%;
 }
 
@@ -517,18 +516,13 @@ main p {
 /* Important Dates highlight card */
 .dates-card {
   width: 100%;
-  margin: 0 0 8px;
+  margin: 15px 0;
   background: #fff;
-  border-radius: 8px;
+  border-radius: 5px;
   overflow: hidden;
   box-shadow:
-    0 4px 12px rgba(37, 99, 235, 0.08),
-    0 2px 6px rgba(0, 0, 0, 0.06);
-  border: 1px solid #e1e7ef;
-}
-
-.text-page .dates-card {
-  margin: 18px 0 32px;
+    0 2px 5px 0 rgba(0, 0, 0, 0.1),
+    0 2px 10px 0 rgba(0, 0, 0, 0.1);
 }
 
 .dates-card-header {
@@ -543,17 +537,14 @@ main p {
 .dates-card-header .label {
   font-size: 1.05rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: #ffffff;
 }
 
 .dates-card-header .tentative {
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 400;
   font-style: italic;
   color: #fde68a;
-  opacity: 1;
 }
 
 .dates-card .table {
@@ -562,7 +553,7 @@ main p {
 
 .dates-card .table th,
 .dates-card .table td {
-  padding: 0.7rem 1.5rem;
+  padding: 0.6rem 22px;
 }
 
 .dates-card .table tr {
