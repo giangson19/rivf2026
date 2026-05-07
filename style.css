@@ -30,6 +30,8 @@ header {
   display: flex;
   justify-content: space-around;
   align-items: center;
+  position: relative;
+  z-index: 1100;
 }
 
 nav {
