@@ -508,8 +508,7 @@ main p {
 
 /* Important Dates highlight card */
 .dates-card {
-  width: fit-content;
-  max-width: 100%;
+  width: 100%;
   margin: 18px 0 32px;
   background: #fff;
   border-radius: 8px;
@@ -570,8 +569,9 @@ main p {
 }
 
 .dates-card .table td.text-end {
+  text-align: right;
   font-weight: 700;
-  color: #1e3a8a;
+  color: #b91c1c;
 }
 
 .content-group {
