@@ -748,14 +748,15 @@ main p {
     display: none;
     position: absolute;
     top: 100%;
-    left: 10px;
-    right: auto;
+    right: 10px;
+    left: auto;
     width: 240px;
     padding: 8px 0;
     border-radius: 5px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     z-index: 1000;
     flex-direction: column;
+    align-items: stretch;
   }
 
   .showmenu {
@@ -766,6 +767,7 @@ main p {
   nav ul li {
     padding: 0;
     margin: 0;
+    width: 100%;
   }
 
   nav ul li a {
@@ -773,6 +775,7 @@ main p {
     padding: 10px 20px;
     justify-content: flex-start;
     text-align: left;
+    width: 100%;
   }
 
   /* In mobile menu, replace underline with left bar for active page */
