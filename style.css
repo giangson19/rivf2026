@@ -220,7 +220,7 @@ main {
 .cover-cta {
   position: absolute;
   left: 50%;
-  bottom: 8%;
+  bottom: 4%;
   transform: translateX(-50%);
   z-index: 1;
   display: inline-flex;
@@ -229,8 +229,10 @@ main {
   background-color: #2563eb;
   color: #fff;
   font-weight: 700;
-  border-radius: 5px;
-  padding: 12px 28px;
+  font-size: 1rem;
+  line-height: 1.4;
+  border-radius: 6px;
+  padding: 16px 32px;
   text-decoration: none;
   box-shadow:
     0 6px 18px rgba(0, 0, 0, 0.35),
