@@ -278,6 +278,16 @@ main {
   background-color: #f0f4ff;
 }
 
+.content-narrow {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+.content-narrow > * {
+  width: 87%;
+}
+
 .about-host-content {
   width: 87%;
   padding: 22px;
