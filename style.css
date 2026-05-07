@@ -720,7 +720,7 @@ main p {
 .member-avatar {
   width: 130px;
   height: 130px;
-  border-radius: 8px;
+  border-radius: 50%;
   background-color: #eef2f7;
   background-image:
     var(--photo, none),
