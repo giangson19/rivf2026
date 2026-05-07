@@ -706,8 +706,7 @@ main p {
   padding: 0;
   margin: 8px 0 4px 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, 170px);
-  justify-content: center;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
   gap: 22px 16px;
 }
 
@@ -762,6 +761,7 @@ main p {
 @media only screen and (max-width: 768px) {
   .member-grid {
     grid-template-columns: repeat(auto-fit, 140px);
+    justify-content: center;
     gap: 18px 10px;
   }
   .member-avatar {
