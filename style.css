@@ -289,7 +289,7 @@ main {
 .about-host {
   display: flex;
   justify-content: center;
-  padding: 45px 0px;
+  padding: 0 0 45px;
   background-color: #f0f4ff;
 }
 
