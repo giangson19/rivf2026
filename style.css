@@ -172,15 +172,20 @@ main {
 
 .cover-banner {
   padding: 0;
+  width: 70%;
+  max-width: 70%;
+  height: 100%;
   overflow: hidden;
   text-decoration: none;
   line-height: 0;
+  background-color: transparent;
 }
 
 .cover-banner img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   border-radius: 5px;
 }
 
