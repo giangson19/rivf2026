@@ -171,8 +171,9 @@ main {
 }
 
 .cover-banner {
-  display: block;
-  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  text-decoration: none;
   line-height: 0;
 }
 
@@ -180,6 +181,7 @@ main {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 5px;
 }
 
 .cover-content {
