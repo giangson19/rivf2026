@@ -554,8 +554,8 @@ main p {
 }
 
 .member-avatar {
-  width: 120px;
-  height: 140px;
+  width: 130px;
+  height: 130px;
   border-radius: 8px;
   background-color: #eef2f7;
   background-image:
@@ -599,8 +599,8 @@ main p {
     gap: 18px 10px;
   }
   .member-avatar {
-    width: 100px;
-    height: 120px;
+    width: 110px;
+    height: 110px;
   }
 }
 
