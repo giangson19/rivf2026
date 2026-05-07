@@ -183,6 +183,12 @@ main {
   height: auto;
 }
 
+.cover-cta {
+  display: flex;
+  justify-content: center;
+  padding: 22px 0 4px;
+}
+
 .cover-content {
   max-width: 70%;
   padding: 30px 35px;
