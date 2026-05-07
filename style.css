@@ -946,6 +946,10 @@ main p {
     height: 60px;
   }
 
+  .cover-cta {
+    display: none;
+  }
+
   html {
     scroll-padding-top: 60px;
   }
