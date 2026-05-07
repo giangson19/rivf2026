@@ -290,11 +290,12 @@ main {
   display: flex;
   justify-content: center;
   padding: 0 0 45px;
+  margin-top: -25px;
   background-color: #f0f4ff;
 }
 
 .about-host-content {
-  width: 87%;
+  width: calc(85% + 20px);
   padding: 22px;
   background-color: #fff;
   box-shadow:
@@ -815,6 +816,7 @@ main p {
 
   .about-host {
     padding: 0 0 25px;
+    margin-top: -10px;
   }
 
   .about-host-content {
@@ -905,6 +907,7 @@ main p {
 
   .about-host {
     padding: 0 0 20px;
+    margin-top: -8px;
   }
 
   .about-host-content {
