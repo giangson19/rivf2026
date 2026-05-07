@@ -197,6 +197,8 @@ main {
 }
 
 .cover-banner {
+  position: relative;
+  isolation: isolate;
   display: block;
   width: 100%;
   line-height: 0;
@@ -213,6 +215,43 @@ main {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.cover-cta {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 5px;
+  padding: 12px 28px;
+  text-decoration: none;
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.35),
+    0 2px 6px rgba(0, 0, 0, 0.2);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cover-cta::after {
+  content: "\2192";
+  transition: transform 0.2s ease;
+}
+
+.cover-cta:hover {
+  background-color: #1d4ed8;
+  transform: translateX(-50%) translateY(-2px);
+}
+
+.cover-cta:hover::after {
+  transform: translateX(3px);
 }
 
 .cover-content {
