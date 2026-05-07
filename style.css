@@ -164,10 +164,22 @@ main {
   align-items: center;
   justify-content: center;
   padding: 25px;
-  background-image: url("images/cover/banner.jpg");
+  background-image: url("https://vinuni.edu.vn/wp-content/uploads/2023/12/img_introduction-2.png");
   background-position: center;
   background-size: cover;
   width: 100%;
+}
+
+.cover-banner {
+  display: block;
+  width: 100%;
+  line-height: 0;
+}
+
+.cover-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .cover-content {
