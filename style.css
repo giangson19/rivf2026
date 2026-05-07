@@ -771,6 +771,8 @@ main p {
   nav ul li a {
     color: #222;
     padding: 10px 20px;
+    justify-content: flex-start;
+    text-align: left;
   }
 
   /* In mobile menu, replace underline with left bar for active page */
