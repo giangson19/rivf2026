@@ -554,19 +554,23 @@ main p {
 }
 
 .member-avatar {
-  width: 110px;
-  height: 110px;
-  border-radius: 50%;
+  width: 120px;
+  height: 140px;
+  border-radius: 8px;
   background-color: #eef2f7;
   background-image:
     var(--photo, none),
     url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b7c2d1'><path d='M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4 0-8 2-8 6v2h16v-2c0-4-4-6-8-6z'/></svg>");
   background-size: cover, 60%;
-  background-position: center, center 60%;
+  background-position:
+    center,
+    center 60%;
   background-repeat: no-repeat, no-repeat;
   border: 1px solid #e1e7ef;
   margin-bottom: 10px;
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
 }
 
 .member-card:hover .member-avatar {
@@ -595,8 +599,8 @@ main p {
     gap: 18px 10px;
   }
   .member-avatar {
-    width: 92px;
-    height: 92px;
+    width: 100px;
+    height: 120px;
   }
 }
 
