@@ -171,6 +171,13 @@ main {
 }
 
 .cover-banner {
+  position: relative;
+  display: block;
+  width: 100%;
+  line-height: 0;
+}
+
+.cover-banner-link {
   display: block;
   width: 100%;
   line-height: 0;
@@ -184,9 +191,11 @@ main {
 }
 
 .cover-cta {
-  display: flex;
-  justify-content: center;
-  padding: 22px 0 4px;
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  z-index: 2;
 }
 
 .cover-content {
