@@ -1,388 +1,653 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Committee – RIVF 2026</title>
-  <link rel="icon" type="image/webp" href="images/gallery/vinuni_favicon.webp">
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  <script src="scripts.js" defer></script>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Committee – RIVF 2026</title>
+    <link
+      rel="icon"
+      type="image/webp"
+      href="images/gallery/vinuni_favicon.webp"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
 
-  <div id="header"></div>
-
-  <main>
-    <section class="text-page">
-
-      <h1>Committee</h1>
-
-      <div class="content-box">
-        <h3>Honorary Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-thanh-thuy.jpg'); --pos: center 70%"></div>
-            <div class="member-name">Nguyen Thanh Thuy</div>
-            <div class="member-affil">Vietnam National University, Hanoi, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/tu-bao-ho.jpg'); --pos: center top"></div>
-            <div class="member-name">Tu Bao Ho</div>
-            <div class="member-affil">Vietnam Institute for Advanced Study in Mathematics, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/vincenzo-piuri.jpg'); --pos: center top"></div>
-            <div class="member-name">Vincenzo Piuri</div>
-            <div class="member-affil">Università degli Studi di Milano, Italy</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>General Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/duong-nguyen-vu.jpg')"></div>
-            <div class="member-name">Duong Nguyen Vu</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/huynh-thi-thanh-binh.jpg'); --pos: center top"></div>
-            <div class="member-name">Huynh Thi Thanh Binh</div>
-            <div class="member-affil">HUST, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/tran-minh-triet.jpg')"></div>
-            <div class="member-name">Tran Minh Triet</div>
-            <div class="member-affil">VNU-HCM, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Technical Program Committee (TPC) Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/le-duy-dung.jpg'); --pos: center top"></div>
-            <div class="member-name">Le Duy Dung</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/vo-nguyen-quoc-bao.jpg')"></div>
-            <div class="member-name">Vo Nguyen Quoc Bao</div>
-            <div class="member-affil">Van Lang University, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/pham-quoc-viet.jpg')"></div>
-            <div class="member-name">Pham Quoc Viet</div>
-            <div class="member-affil">Trinity College Dublin, Ireland</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/luu-anh-tuan.jpg')"></div>
-            <div class="member-name">Luu Anh Tuan</div>
-            <div class="member-affil">NTU/VinUni, Singapore</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/la-manh-hung.jpg')"></div>
-            <div class="member-name">La Manh Hung</div>
-            <div class="member-affil">University of Nevada/VinDynamics, USA</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Publication Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/huynh-thanh-trung.jpg'); --pos: center top"></div>
-            <div class="member-name">Huynh Thanh Trung</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/le-trung-hoang.jpg')"></div>
-            <div class="member-name">Le Trung Hoang</div>
-            <div class="member-affil">VNU-HCM</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Local Arrangement Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/chu-thi-mai-hong.jpg')"></div>
-            <div class="member-name">Chu Thi Mai Hong</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/vu-van-khu.jpg')"></div>
-            <div class="member-name">Vu Van Khu</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/yuvraj-sahni.jpg'); --pos: center top"></div>
-            <div class="member-name">Yuvraj Sahni</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Publicity Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/le-duc-trong.jpg')"></div>
-            <div class="member-name">Le Duc Trong</div>
-            <div class="member-affil">VNU-UET</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/hoang-tuan-anh.jpg')"></div>
-            <div class="member-name">Hoang Tuan Anh</div>
-            <div class="member-affil">RMIT, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Finance Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-tuan-binh.jpg')"></div>
-            <div class="member-name">Nguyen Tuan Binh</div>
-            <div class="member-affil">VinUniversity, Hanoi, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/duong-quang-huy.jpg')"></div>
-            <div class="member-name">Duong Quang Huy</div>
-            <div class="member-affil">HUST, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-thi-minh-huyen.jpg')"></div>
-            <div class="member-name">Nguyen Thi Minh Huyen</div>
-            <div class="member-affil">VNU-HUS, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Organizing Secretaries</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/kieu-hai-dang.jpg')"></div>
-            <div class="member-name">Kieu Hai Dang</div>
-            <div class="member-affil">VinUniversity/UTS, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/ta-quang-hieu.jpg'); --pos: center top"></div>
-            <div class="member-name">Ta Quang Hieu</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Workshop Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-phuoc-quy-duy.jpg')"></div>
-            <div class="member-name">Nguyen Phuoc Quy Duy</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Tutorial Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/doan-dang-khoa.jpg')"></div>
-            <div class="member-name">Doan Dang Khoa</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Industry Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-dang-tung.jpg')"></div>
-            <div class="member-name">Nguyen Dang Tung</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="content-box">
-        <h3>Doctoral Consortium Chairs</h3>
-        <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/thai-mai-thanh.jpg'); --pos: center top"></div>
-            <div class="member-name">Thai Mai Thanh</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-        </ul>
-      </div>
-
-      <h2>Track Chairs</h2>
-
-      <div class="content-group">
+    <main>
+      <section class="text-page">
+        <h1>Committee</h1>
 
         <div class="content-box">
-          <h3>AI Foundations and Big Data</h3>
+          <h3>Honorary Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/than-quang-khoat.jpg')"></div>
-            <div class="member-name">Than Quang Khoat</div>
-            <div class="member-affil">HUST, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/quan-thanh-tho.jpg')"></div>
-            <div class="member-name">Quan Thanh Tho</div>
-            <div class="member-affil">HCMUT, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-cam-tu.jpg')"></div>
-            <div class="member-name">Nguyen Cam Tu</div>
-            <div class="member-affil">Nanjing University, China</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/nguyen-thanh-thuy.jpg&quot;);
+                  --pos: center 70%;
+                "
+              ></div>
+              <div class="member-name">Nguyen Thanh Thuy</div>
+              <div class="member-affil">
+                Vietnam National University, Hanoi, Vietnam
+              </div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/tu-bao-ho.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Tu Bao Ho</div>
+              <div class="member-affil">
+                Vietnam Institute for Advanced Study in Mathematics, Vietnam
+              </div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/vincenzo-piuri.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Vincenzo Piuri</div>
+              <div class="member-affil">
+                Università degli Studi di Milano, Italy
+              </div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>AI Applications</h3>
+          <h3>General Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/zengchang-qin.jpg')"></div>
-            <div class="member-name">ZengChang Qin</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/ce-zhang.jpg')"></div>
-            <div class="member-name">Ce Zhang</div>
-            <div class="member-affil">University of Sheffield, UK</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-thanh-hong.jpg')"></div>
-            <div class="member-name">Nguyen Thanh Hong</div>
-            <div class="member-affil">University of Oregon, USA</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/duong-nguyen-vu.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Duong Nguyen Vu</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/huynh-thi-thanh-binh.jpg&quot;);
+                  --pos: center 20%;
+                "
+              ></div>
+              <div class="member-name">Huynh Thi Thanh Binh</div>
+              <div class="member-affil">HUST, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/tran-minh-triet.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Tran Minh Triet</div>
+              <div class="member-affil">VNU-HCM, Vietnam</div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>Communications, Networking, IoT, Cloud Computing</h3>
+          <h3>Technical Program Committee (TPC) Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-van-dinh.jpg'); --pos: center top"></div>
-            <div class="member-name">Nguyen Van Dinh</div>
-            <div class="member-affil">Trinity College Dublin, Ireland</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/trinh-van-chien.jpg'); --pos: center top"></div>
-            <div class="member-name">Trinh Van Chien</div>
-            <div class="member-affil">HUST, Vietnam</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/le-duy-dung.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Le Duy Dung</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/vo-nguyen-quoc-bao.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Vo Nguyen Quoc Bao</div>
+              <div class="member-affil">Van Lang University, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/pham-quoc-viet.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Pham Quoc Viet</div>
+              <div class="member-affil">Trinity College Dublin, Ireland</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/luu-anh-tuan.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Luu Anh Tuan</div>
+              <div class="member-affil">NTU/VinUni, Singapore</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/la-manh-hung.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">La Manh Hung</div>
+              <div class="member-affil">
+                University of Nevada/VinDynamics, USA
+              </div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>Cyber-Security, Cryptography, Blockchain</h3>
+          <h3>Publication Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-dinh-duc-nha.jpg'); --pos: center top"></div>
-            <div class="member-name">Nguyen Dinh Duc Nha</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/sam-goundar.jpg')"></div>
-            <div class="member-name">Sam Goundar</div>
-            <div class="member-affil">RMIT, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/tran-anh-duy.jpg')"></div>
-            <div class="member-name">Tran Anh Duy</div>
-            <div class="member-affil">KU Leuven, Belgium</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/huynh-thanh-trung.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Huynh Thanh Trung</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/le-trung-hoang.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Le Trung Hoang</div>
+              <div class="member-affil">VNU-HCM</div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>Software Engineering, Info Systems, Modeling</h3>
+          <h3>Local Arrangement Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-van-son.jpg')"></div>
-            <div class="member-name">Nguyen Van Son</div>
-            <div class="member-affil">VNU-UET, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/cha-sungdeok.jpg'); --pos: center top"></div>
-            <div class="member-name">Cha Sungdeok</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/bui-duy-quoc-nghi.jpg')"></div>
-            <div class="member-name">Bui Duy Quoc Nghi</div>
-            <div class="member-affil">Google Research, USA</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/chu-thi-mai-hong.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Chu Thi Mai Hong</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="--photo: url(&quot;images/speakers/vu-van-khu.jpg&quot;)"
+              ></div>
+              <div class="member-name">Vu Van Khu</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/yuvraj-sahni.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Yuvraj Sahni</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>Physical AI, Robotics</h3>
+          <h3>Publicity Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-xuan-hung.jpg')"></div>
-            <div class="member-name">Nguyen Xuan Hung</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/nguyen-vu-linh.jpg'); --pos: center top"></div>
-            <div class="member-name">Nguyen Vu Linh</div>
-            <div class="member-affil">VinUniversity, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/le-thai-an.jpg')"></div>
-            <div class="member-name">Le Thai An</div>
-            <div class="member-affil">VinRobotics, Vietnam</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/le-duc-trong.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Le Duc Trong</div>
+              <div class="member-affil">VNU-UET</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/hoang-tuan-anh.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Hoang Tuan Anh</div>
+              <div class="member-affil">RMIT, Vietnam</div>
+            </li>
+          </ul>
         </div>
 
         <div class="content-box">
-          <h3>Applied Operations Research and Optimization</h3>
+          <h3>Finance Chairs</h3>
           <ul class="member-grid">
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/ha-minh-hoang.jpg'); --pos: center top"></div>
-            <div class="member-name">Ha Minh Hoang</div>
-            <div class="member-affil">NEU, Vietnam</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/mai-anh-tien.jpg')"></div>
-            <div class="member-name">Mai Anh Tien</div>
-            <div class="member-affil">Singapore Management University</div>
-          </li>
-          <li class="member-card">
-            <div class="member-avatar" style="--photo: url('images/speakers/viet-hung-nguyen.jpg')"></div>
-            <div class="member-name">Viet Hung Nguyen</div>
-            <div class="member-affil">Clermont Auvergne University, France</div>
-          </li>
-        </ul>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/nguyen-tuan-binh.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Nguyen Tuan Binh</div>
+              <div class="member-affil">VinUniversity, Hanoi, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/duong-quang-huy.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Duong Quang Huy</div>
+              <div class="member-affil">HUST, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/nguyen-thi-minh-huyen.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Nguyen Thi Minh Huyen</div>
+              <div class="member-affil">VNU-HUS, Vietnam</div>
+            </li>
+          </ul>
         </div>
 
-      </div>
+        <div class="content-box">
+          <h3>Organizing Secretaries</h3>
+          <ul class="member-grid">
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/kieu-hai-dang.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Kieu Hai Dang</div>
+              <div class="member-affil">VinUniversity/UTS, Vietnam</div>
+            </li>
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/ta-quang-hieu.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Ta Quang Hieu</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
+        </div>
 
-      <h2>TPC Members</h2>
-      <p>To be announced. For reference, see the <a href="https://rivf2025.org/?page_id=12" target="_blank">RIVF 2025 committee</a>.</p>
+        <div class="content-box">
+          <h3>Workshop Chairs</h3>
+          <ul class="member-grid">
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/nguyen-phuoc-quy-duy.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Nguyen Phuoc Quy Duy</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
+        </div>
 
-    </section>
-  </main>
+        <div class="content-box">
+          <h3>Tutorial Chairs</h3>
+          <ul class="member-grid">
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/doan-dang-khoa.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Doan Dang Khoa</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
+        </div>
 
-  <div id="footer"></div>
+        <div class="content-box">
+          <h3>Industry Chairs</h3>
+          <ul class="member-grid">
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/nguyen-dang-tung.jpg&quot;);
+                "
+              ></div>
+              <div class="member-name">Nguyen Dang Tung</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
+        </div>
 
-</body>
+        <div class="content-box">
+          <h3>Doctoral Consortium Chairs</h3>
+          <ul class="member-grid">
+            <li class="member-card">
+              <div
+                class="member-avatar"
+                style="
+                  --photo: url(&quot;images/speakers/thai-mai-thanh.jpg&quot;);
+                  --pos: center top;
+                "
+              ></div>
+              <div class="member-name">Thai Mai Thanh</div>
+              <div class="member-affil">VinUniversity, Vietnam</div>
+            </li>
+          </ul>
+        </div>
+
+        <h2>Track Chairs</h2>
+
+        <div class="content-group">
+          <div class="content-box">
+            <h3>AI Foundations and Big Data</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/than-quang-khoat.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Than Quang Khoat</div>
+                <div class="member-affil">HUST, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/quan-thanh-tho.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Quan Thanh Tho</div>
+                <div class="member-affil">HCMUT, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-cam-tu.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Nguyen Cam Tu</div>
+                <div class="member-affil">Nanjing University, China</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>AI Applications</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/zengchang-qin.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">ZengChang Qin</div>
+                <div class="member-affil">VinUniversity, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="--photo: url(&quot;images/speakers/ce-zhang.jpg&quot;)"
+                ></div>
+                <div class="member-name">Ce Zhang</div>
+                <div class="member-affil">University of Sheffield, UK</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-thanh-hong.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Nguyen Thanh Hong</div>
+                <div class="member-affil">University of Oregon, USA</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>Communications, Networking, IoT, Cloud Computing</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-van-dinh.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Nguyen Van Dinh</div>
+                <div class="member-affil">Trinity College Dublin, Ireland</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/trinh-van-chien.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Trinh Van Chien</div>
+                <div class="member-affil">HUST, Vietnam</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>Cyber-Security, Cryptography, Blockchain</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-dinh-duc-nha.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Nguyen Dinh Duc Nha</div>
+                <div class="member-affil">VinUniversity, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/sam-goundar.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Sam Goundar</div>
+                <div class="member-affil">RMIT, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/tran-anh-duy.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Tran Anh Duy</div>
+                <div class="member-affil">KU Leuven, Belgium</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>Software Engineering, Info Systems, Modeling</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-van-son.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Nguyen Van Son</div>
+                <div class="member-affil">VNU-UET, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/cha-sungdeok.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Cha Sungdeok</div>
+                <div class="member-affil">VinUniversity, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/bui-duy-quoc-nghi.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Bui Duy Quoc Nghi</div>
+                <div class="member-affil">Google Research, USA</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>Physical AI, Robotics</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-xuan-hung.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Nguyen Xuan Hung</div>
+                <div class="member-affil">VinUniversity, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/nguyen-vu-linh.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Nguyen Vu Linh</div>
+                <div class="member-affil">VinUniversity, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/le-thai-an.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Le Thai An</div>
+                <div class="member-affil">VinRobotics, Vietnam</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="content-box">
+            <h3>Applied Operations Research and Optimization</h3>
+            <ul class="member-grid">
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/ha-minh-hoang.jpg&quot;);
+                    --pos: center top;
+                  "
+                ></div>
+                <div class="member-name">Ha Minh Hoang</div>
+                <div class="member-affil">NEU, Vietnam</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/mai-anh-tien.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Mai Anh Tien</div>
+                <div class="member-affil">Singapore Management University</div>
+              </li>
+              <li class="member-card">
+                <div
+                  class="member-avatar"
+                  style="
+                    --photo: url(&quot;images/speakers/viet-hung-nguyen.jpg&quot;);
+                  "
+                ></div>
+                <div class="member-name">Viet Hung Nguyen</div>
+                <div class="member-affil">
+                  Clermont Auvergne University, France
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <h2>TPC Members</h2>
+        <p>
+          To be announced. For reference, see the
+          <a href="https://rivf2025.org/?page_id=12" target="_blank"
+            >RIVF 2025 committee</a
+          >.
+        </p>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+  </body>
 </html>
