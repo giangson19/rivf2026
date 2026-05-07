@@ -814,7 +814,7 @@ main p {
   }
 
   .about-host {
-    padding: 25px 0;
+    padding: 0 0 25px;
   }
 
   .about-host-content {
@@ -904,7 +904,7 @@ main p {
   }
 
   .about-host {
-    padding: 20px 0;
+    padding: 0 0 20px;
   }
 
   .about-host-content {
