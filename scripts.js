@@ -57,6 +57,42 @@ function loadComponents() {
   document.getElementById("header").innerHTML = header;
   document.getElementById("footer").innerHTML = footer;
 
+  // Mark active nav item based on current page
+  const path = window.location.pathname.split("/").pop() || "index.html";
+  // Map sub-pages to their parent menu group so the parent stays highlighted
+  const groupMap = {
+    "call-for-papers.html": "Authors",
+    "call-for-special-sessions.html": "Authors",
+    "call-for-tutorials.html": "Authors",
+    "call-for-doctoral-consortium.html": "Authors",
+    "presentation-guidelines.html": "Authors",
+    "camera-ready.html": "Authors",
+    "program.html": "Program",
+    "keynote-speakers.html": "Program",
+    "tutorials.html": "Program",
+    "session-chair-guidelines.html": "Program",
+    "venue.html": "Venue/Travel",
+    "accommodation.html": "Venue/Travel",
+    "information.html": "Venue/Travel",
+  };
+  const groupLabel = groupMap[path];
+  document.querySelectorAll("nav ul.main__ul > li").forEach((li) => {
+    const topLink = li.querySelector(":scope > a");
+    if (!topLink) return;
+    if (topLink.classList.contains("link-btn")) return; // skip Submit Paper CTA
+    const href = (topLink.getAttribute("href") || "").split("/").pop();
+    const label = topLink.textContent.trim();
+    if (href === path || (groupLabel && label === groupLabel)) {
+      li.classList.add("active");
+    }
+    // Also mark the inner dropdown item if it matches the current page
+    li.querySelectorAll("ul.dropdown a").forEach((a) => {
+      if ((a.getAttribute("href") || "").split("/").pop() === path) {
+        a.classList.add("active");
+      }
+    });
+  });
+
   // responsive menu
   document.querySelector("#menu").addEventListener("click", () => {
     document.querySelector("nav ul").classList.toggle("showmenu");

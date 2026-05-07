@@ -68,6 +68,29 @@ nav ul li a:hover {
   background-color: #f2f2f2;
 }
 
+/* Active page indicator */
+nav ul li.active > a:not(.link-btn) {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+nav ul li.active > a:not(.link-btn)::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 4px;
+  height: 2px;
+  background-color: #2563eb;
+  border-radius: 2px;
+}
+
+nav ul li ul.dropdown li a.active {
+  color: #2563eb;
+  font-weight: 600;
+  background-color: #eff4ff;
+}
+
 .link-btn {
   background-color: #2563eb;
   color: #fff;
@@ -747,6 +770,17 @@ main p {
   nav ul li a {
     color: #222;
     padding: 10px 20px;
+  }
+
+  /* In mobile menu, replace underline with left bar for active page */
+  nav ul li.active > a:not(.link-btn)::after {
+    left: 0;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    height: auto;
+    border-radius: 0;
   }
 
   /* Make dropdowns work inline in mobile menu */
