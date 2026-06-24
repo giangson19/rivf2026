@@ -596,6 +596,39 @@ main p {
   border-bottom: 1px solid #e5e5e5;
 }
 
+.registration-fees-table {
+  min-width: 780px;
+}
+
+.registration-fees-table thead th {
+  background-color: #f1f5f9;
+  font-weight: 700;
+}
+
+.registration-fees-table th,
+.registration-fees-table td {
+  vertical-align: top;
+  white-space: normal;
+}
+
+.registration-fees-table [rowspan] {
+  vertical-align: middle;
+}
+
+.registration-fees-table th:first-child {
+  min-width: 180px;
+}
+
+.registration-fees-table .text-end {
+  white-space: nowrap;
+}
+
+.table-note {
+  margin-top: 10px;
+  color: #475569;
+  font-size: 14px;
+}
+
 /* Important Dates highlight card */
 .dates-card {
   width: 100%;
