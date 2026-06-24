@@ -12,6 +12,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px; /* Offset for sticky menu */
+  --mobile-page-gutter: 16px;
 }
 
 #header {
@@ -596,6 +597,12 @@ main p {
   border-bottom: 1px solid #e5e5e5;
 }
 
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 .registration-fees-table {
   min-width: 780px;
 }
@@ -1072,7 +1079,8 @@ main p {
 
   .content-left,
   .content-right {
-    width: 95%;
+    width: calc(100% - (2 * var(--mobile-page-gutter)));
+    max-width: 640px;
   }
 
   .about-host {
@@ -1081,7 +1089,8 @@ main p {
   }
 
   .about-host-content {
-    width: 95%;
+    width: calc(100% - (2 * var(--mobile-page-gutter)));
+    max-width: 640px;
   }
 
   .sponsors h3 {
@@ -1089,7 +1098,7 @@ main p {
   }
 
   .sponsors div {
-    width: 95%;
+    width: calc(100% - (2 * var(--mobile-page-gutter)));
     justify-content: center;
   }
 
@@ -1100,7 +1109,7 @@ main p {
   }
 
   .text-page {
-    width: 95%;
+    width: calc(100% - (2 * var(--mobile-page-gutter)));
     margin: 20px 0;
   }
 
@@ -1112,9 +1121,73 @@ main p {
     font-size: 20px;
   }
 
+  .content-box > .table:not(.registration-fees-table) {
+    display: table;
+    table-layout: fixed;
+    overflow: visible;
+    width: 100%;
+  }
+
+  .content-box > .table:not(.registration-fees-table) th,
+  .content-box > .table:not(.registration-fees-table) td {
+    padding: 0.7rem 12px 0.7rem 0;
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .content-box > .table:not(.registration-fees-table) th {
+    width: 58%;
+  }
+
+  .content-box > .table:not(.registration-fees-table) td.text-end {
+    width: 42%;
+  }
+
+  .dates-card-header {
+    padding: 13px 16px;
+    gap: 8px;
+  }
+
+  .dates-card-header .label {
+    font-size: 0.95rem;
+  }
+
+  .dates-card-header .tentative {
+    font-size: 0.78rem;
+  }
+
+  .dates-card .table {
+    display: table;
+    table-layout: fixed;
+    overflow: visible;
+    width: 100%;
+  }
+
+  .dates-card .table th,
+  .dates-card .table td {
+    padding: 0.7rem 16px;
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .dates-card .table th {
+    width: 58%;
+  }
+
+  .dates-card .table td.text-end {
+    width: 42%;
+  }
+
   .topics-grid {
     grid-template-columns: 1fr;
     gap: 14px;
+  }
+
+  .table-scroll .registration-fees-table {
+    display: table;
+    overflow: visible;
   }
 
   .content-group img {
