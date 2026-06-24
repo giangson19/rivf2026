@@ -672,6 +672,33 @@ main p {
   flex-wrap: wrap;
 }
 
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 15px 0 20px;
+}
+
+.topics-grid .content-box {
+  height: 100%;
+  margin: 0;
+  padding: 0 16px 14px;
+}
+
+.topics-grid .content-box h3 {
+  margin: 14px 0 8px;
+  font-size: 15px;
+}
+
+.topics-grid .content-box ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.topics-grid .content-box li {
+  margin: 5px 0;
+}
+
 .content-box-small {
   display: flex;
   width: fit-content;
@@ -1050,6 +1077,11 @@ main p {
 
   .text-page h2 {
     font-size: 20px;
+  }
+
+  .topics-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .content-group img {
