@@ -1164,7 +1164,7 @@ main p {
   }
 
   .dates-card-header .label {
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   .dates-card-header .tentative {
@@ -1180,18 +1180,19 @@ main p {
 
   .dates-card .table th,
   .dates-card .table td {
-    padding: 0.7rem 16px;
+    padding: 0.7rem 12px;
     white-space: normal;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.35;
   }
 
   .dates-card .table th {
-    width: 58%;
+    width: 50%;
   }
 
   .dates-card .table td.text-end {
-    width: 42%;
+    width: 50%;
+    white-space: nowrap;
   }
 
   .topics-grid {
