@@ -836,18 +836,30 @@ main p {
 
 @media only screen and (max-width: 768px) {
   .member-grid {
-    grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
-    gap: 16px 8px;
+    display: grid;
+    width: min(100%, 312px);
+    margin: 8px auto 4px auto;
+    grid-template-columns: repeat(3, minmax(0, 88px));
+    justify-content: space-between;
+    justify-items: center;
+    align-items: flex-start;
+    gap: 18px 0;
+  }
+  .member-card {
+    width: 88px;
+    min-width: 0;
+    padding: 0;
   }
   .member-avatar {
-    width: 90px;
-    height: 90px;
+    width: 86px;
+    height: 86px;
   }
   .member-name {
+    width: 100%;
     font-size: 0.82rem;
   }
   .member-affil {
+    width: 100%;
     font-size: 0.74rem;
   }
 }
