@@ -779,11 +779,13 @@ main p {
 .text-page .member-grid {
   list-style: none;
   padding: 0;
-  margin: 8px 0 4px 0;
+  margin: 14px 0 8px 0;
+  width: 100%;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 220px));
-  justify-content: center;
-  gap: 22px 16px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  justify-content: stretch;
+  justify-items: center;
+  gap: 28px;
 }
 
 .text-page .member-card {
@@ -791,7 +793,8 @@ main p {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 4px;
+  width: min(100%, 240px);
+  padding: 4px 8px;
 }
 
 .member-avatar {
@@ -837,22 +840,22 @@ main p {
 @media only screen and (max-width: 768px) {
   .text-page .member-grid {
     display: grid;
-    width: min(100%, 312px);
-    margin: 8px auto 4px auto;
-    grid-template-columns: repeat(3, minmax(0, 88px));
-    justify-content: space-between;
+    width: 100%;
+    margin: 8px 0 4px auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: stretch;
     justify-items: center;
     align-items: flex-start;
-    gap: 18px 0;
+    gap: 18px 6px;
   }
   .text-page .member-card {
-    width: 88px;
+    width: 100%;
     min-width: 0;
-    padding: 0;
+    padding: 0 2px;
   }
   .member-avatar {
-    width: 86px;
-    height: 86px;
+    width: clamp(72px, 22vw, 86px);
+    height: clamp(72px, 22vw, 86px);
   }
   .member-name {
     width: 100%;
