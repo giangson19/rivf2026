@@ -566,7 +566,9 @@ main p {
 }
 
 .content-box h3,
-.content-box h4 {
+.content-box h4,
+.content-box-small h3,
+.content-box-small h4 {
   border-bottom: 2px solid var(--brand-blue);
   padding-bottom: 6px;
   margin: 20px 0 12px;
@@ -1161,7 +1163,8 @@ main p {
     font-size: 20px;
   }
 
-  .content-box > .table:not(.registration-fees-table) {
+  .content-box > .table:not(.registration-fees-table),
+  .content-box-small > .table {
     display: table;
     table-layout: fixed;
     overflow: visible;
@@ -1169,18 +1172,22 @@ main p {
   }
 
   .content-box > .table:not(.registration-fees-table) th,
-  .content-box > .table:not(.registration-fees-table) td {
+  .content-box > .table:not(.registration-fees-table) td,
+  .content-box-small > .table th,
+  .content-box-small > .table td {
     padding: 0.7rem 12px 0.7rem 0;
     white-space: normal;
     font-size: 14px;
     line-height: 1.35;
   }
 
-  .content-box > .table:not(.registration-fees-table) th {
+  .content-box > .table:not(.registration-fees-table) th,
+  .content-box-small > .table th {
     width: 58%;
   }
 
-  .content-box > .table:not(.registration-fees-table) td.text-end {
+  .content-box > .table:not(.registration-fees-table) td.text-end,
+  .content-box-small > .table td.text-end {
     width: 42%;
   }
 
