@@ -13,6 +13,22 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px; /* Offset for sticky menu */
   --mobile-page-gutter: 16px;
+  --brand-blue: #2563eb;
+  --brand-blue-dark: #1e3a8a;
+  --text-strong: #1f2a44;
+  --text-muted: #475569;
+  --surface: #fff;
+  --surface-subtle: #f8fafc;
+  --surface-blue: #eff6ff;
+  --line: #e2e8f0;
+  --line-soft: #eef2f7;
+  --card-radius: 6px;
+  --control-radius: 5px;
+  --card-padding-x: 20px;
+  --card-padding-y: 20px;
+  --card-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.1),
+    0 2px 10px 0 rgba(0, 0, 0, 0.1);
 }
 
 #header {
@@ -270,7 +286,7 @@ main {
   max-width: 70%;
   padding: 30px 35px;
   background-color: rgba(255, 255, 255, 0.88);
-  border-radius: 5px;
+  border-radius: var(--card-radius);
 
   display: flex;
   flex-direction: column;
@@ -326,11 +342,9 @@ main {
   flex-direction: column;
   width: 100%;
   padding: 22px 22px;
-  background-color: #fff;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
+  background-color: var(--surface);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--card-radius);
 
   flex: 1;
   overflow-y: visible;
@@ -338,9 +352,9 @@ main {
 
 .content-text h3,
 .content-text h4 {
-  border-bottom: 2px solid #2563eb;
+  border-bottom: 2px solid var(--brand-blue);
   padding-bottom: 6px;
-  margin-bottom: 10px;
+  margin: 0 0 12px;
 }
 
 .conference-title {
@@ -372,17 +386,15 @@ main {
 .about-host-content {
   width: calc(85% + 20px);
   padding: 22px;
-  background-color: #fff;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
+  background-color: var(--surface);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--card-radius);
 }
 
 .about-host-content h3 {
-  border-bottom: 2px solid #2563eb;
+  border-bottom: 2px solid var(--brand-blue);
   padding-bottom: 6px;
-  margin-bottom: 10px;
+  margin: 0 0 12px;
 }
 
 .about-host-content a {
@@ -523,7 +535,7 @@ main p {
   color: #1e3a5f;
   background-color: #e8f0fe;
   border: 1px solid #bfcfea;
-  border-radius: 6px;
+  border-radius: var(--card-radius);
   padding: 10px 20px;
   margin: 0 auto 20px auto;
 }
@@ -541,13 +553,11 @@ main p {
   display: flex;
   flex-direction: column;
   width: 100%;
-  padding: 0px 20px 20px 20px;
-  background-color: #fff;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
-  margin: 15px 0px;
+  padding: 0 var(--card-padding-x) var(--card-padding-y);
+  background-color: var(--surface);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--card-radius);
+  margin: 16px 0;
 }
 
 .content-box ol {
@@ -557,16 +567,16 @@ main p {
 
 .content-box h3,
 .content-box h4 {
-  border-bottom: 2px solid #2563eb;
+  border-bottom: 2px solid var(--brand-blue);
   padding-bottom: 6px;
-  margin-bottom: 10px;
+  margin: 20px 0 12px;
 }
 
 .code-block {
   background-color: #1e293b;
   color: #e2e8f0;
   padding: 18px 22px;
-  border-radius: 6px;
+  border-radius: var(--card-radius);
   font-family: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
   font-size: 14px;
   line-height: 1.6;
@@ -587,14 +597,14 @@ main p {
 .table th,
 .table td {
   text-align: left;
-  padding: 0.5rem 1.5rem 0.5rem 0;
+  padding: 0.65rem 1.25rem 0.65rem 0;
   white-space: nowrap;
 }
 .table tr {
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid var(--line);
 }
 .table tr:last-child {
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid var(--line);
 }
 
 .table-scroll {
@@ -608,7 +618,7 @@ main p {
 }
 
 .registration-fees-table thead th {
-  background-color: #f1f5f9;
+  background-color: var(--surface-subtle);
   font-weight: 700;
 }
 
@@ -632,7 +642,7 @@ main p {
 
 .table-note {
   margin-top: 10px;
-  color: #475569;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -644,22 +654,24 @@ main p {
 .dates-card {
   width: 100%;
   margin: 0;
-  background: #fff;
-  border-radius: 5px;
+  background: var(--surface);
+  border-radius: var(--card-radius);
   overflow: hidden;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
+  box-shadow: var(--card-shadow);
 }
 
 .text-page .dates-card {
-  margin: 20px 0;
+  margin: 20px 0 16px;
 }
 
 .dates-card-header {
-  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  background: linear-gradient(
+    135deg,
+    var(--brand-blue-dark) 0%,
+    var(--brand-blue) 100%
+  );
   color: #fff;
-  padding: 16px 22px;
+  padding: 14px var(--card-padding-x);
   display: flex;
   align-items: baseline;
   gap: 10px;
@@ -684,11 +696,11 @@ main p {
 
 .dates-card .table th,
 .dates-card .table td {
-  padding: 0.85rem 22px;
+  padding: 0.75rem var(--card-padding-x);
 }
 
 .dates-card .table tr {
-  border-bottom: 1px solid #eef2f7;
+  border-bottom: 1px solid var(--line-soft);
 }
 
 .dates-card .table tr:last-child {
@@ -696,18 +708,18 @@ main p {
 }
 
 .dates-card .table tr:nth-child(even) {
-  background-color: #f8fafc;
+  background-color: var(--surface-subtle);
 }
 
 .dates-card .table th {
-  color: #1f2a44;
+  color: var(--text-strong);
   font-weight: 500;
 }
 
 .dates-card .table td.text-end {
   text-align: right;
   font-weight: 400;
-  color: #1f2a44;
+  color: var(--text-strong);
 }
 
 .content-group {
@@ -748,13 +760,11 @@ main p {
   width: fit-content;
   max-width: 100%;
   flex-direction: column;
-  padding: 0px 20px 20px 20px;
-  background-color: #fff;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
-  margin: 15px 0px;
+  padding: 0 var(--card-padding-x) var(--card-padding-y);
+  background-color: var(--surface);
+  box-shadow: var(--card-shadow);
+  border-radius: var(--card-radius);
+  margin: 16px 0;
 }
 
 .content-group img {
@@ -765,10 +775,8 @@ main p {
   margin: 10px 10px;
   height: 46vh;
   max-width: 100%;
-  border-radius: 5px;
-  box-shadow:
-    0 2px 5px 0 rgba(0, 0, 0, 0.1),
-    0 2px 10px 0 rgba(0, 0, 0, 0.1);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
 }
 
 .bx-menu {
@@ -1235,16 +1243,16 @@ main p {
 
   .fee-mobile-group {
     overflow: hidden;
-    border: 1px solid #e2e8f0;
-    border-radius: 6px;
-    background-color: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--card-radius);
+    background-color: var(--surface);
   }
 
   .registration-fees-mobile h4 {
     margin: 0;
     padding: 10px 12px;
     border-bottom: 1px solid #dbeafe;
-    background-color: #f8fafc;
+    background-color: var(--surface-subtle);
     color: #1e3a5f;
     font-size: 14px;
     font-weight: 700;
@@ -1253,7 +1261,7 @@ main p {
 
   .fee-mobile-subhead {
     padding: 8px 12px;
-    background-color: #eff6ff;
+    background-color: var(--surface-blue);
     color: #1e40af;
     font-size: 13px;
     font-weight: 700;
@@ -1266,7 +1274,7 @@ main p {
     align-items: center;
     gap: 10px;
     padding: 8px 12px;
-    border-top: 1px solid #eef2f7;
+    border-top: 1px solid var(--line-soft);
   }
 
   .fee-mobile-row:first-of-type {
@@ -1281,13 +1289,13 @@ main p {
   }
 
   .fee-mobile-row strong {
-    color: #1f2a44;
+    color: var(--text-strong);
     text-align: right;
     white-space: nowrap;
   }
 
   .fee-mobile-row span:last-child {
-    color: #475569;
+    color: var(--text-muted);
     text-align: right;
     white-space: nowrap;
   }
