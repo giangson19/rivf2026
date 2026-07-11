@@ -652,6 +652,77 @@ main p {
   display: none;
 }
 
+.tpc-members-box {
+  padding-top: 18px;
+}
+
+.tpc-members-list-head,
+.tpc-members-list li {
+  display: grid;
+  grid-template-columns:
+    minmax(160px, 0.8fr) minmax(280px, 1.65fr)
+    minmax(105px, 0.42fr);
+  column-gap: 18px;
+}
+
+.tpc-members-list-head {
+  align-items: center;
+  padding: 0.7rem 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 6px 6px 0 0;
+  background-color: var(--surface-subtle);
+  color: var(--text-strong);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.tpc-members-list-head span:last-child {
+  text-align: right;
+}
+
+.text-page .tpc-members-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--line-soft);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  overflow: hidden;
+}
+
+.tpc-members-list li {
+  align-items: start;
+  margin: 0;
+  padding: 0.68rem 14px;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.tpc-members-list li:nth-child(even) {
+  background-color: var(--surface-subtle);
+}
+
+.tpc-members-list li:last-child {
+  border-bottom: none;
+}
+
+.tpc-member-name {
+  color: var(--text-strong);
+  font-weight: 500;
+}
+
+.tpc-member-affil,
+.tpc-member-country {
+  color: var(--text-muted);
+}
+
+.tpc-member-country {
+  text-align: right;
+  white-space: nowrap;
+}
+
 /* Important Dates highlight card */
 .dates-card {
   width: 100%;
@@ -1226,6 +1297,45 @@ main p {
   .dates-card .table td.text-end {
     width: 50%;
     white-space: nowrap;
+  }
+
+  .tpc-members-box {
+    padding-top: 14px;
+  }
+
+  .tpc-members-list-head {
+    display: none;
+  }
+
+  .tpc-members-list {
+    border-top: 1px solid var(--line-soft);
+    border-radius: 6px;
+  }
+
+  .tpc-members-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    padding: 0.72rem 12px;
+  }
+
+  .tpc-member-name,
+  .tpc-member-affil,
+  .tpc-member-country {
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .tpc-member-name {
+    font-size: 0.9rem;
+  }
+
+  .tpc-member-affil,
+  .tpc-member-country {
+    font-size: 0.82rem;
+  }
+
+  .tpc-member-country {
+    text-align: left;
   }
 
   .topics-grid {
