@@ -768,6 +768,14 @@ main p {
   table-layout: fixed;
 }
 
+.dates-card .table th {
+  width: 62%;
+}
+
+.dates-card .table td {
+  width: 38%;
+}
+
 .dates-card .table th,
 .dates-card .table td {
   padding: 0.75rem var(--card-padding-x);
@@ -803,7 +811,7 @@ main p {
 
 .date-new {
   color: var(--text-strong);
-  font-weight: 500;
+  font-weight: 400;
   white-space: nowrap;
 }
 
