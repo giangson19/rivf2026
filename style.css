@@ -848,7 +848,8 @@ main p {
 }
 
 .home-dates-card .table td.text-end {
-  white-space: normal;
+  overflow: visible;
+  white-space: nowrap;
 }
 
 .home-dates-card .deadline-dates {
@@ -1388,15 +1389,15 @@ main p {
   .home-dates-card .table th,
   .home-dates-card .table td.text-end {
     width: auto;
-    white-space: normal;
+    white-space: nowrap;
   }
 
   .home-dates-card .table td.deadline-dates {
-    white-space: normal;
+    white-space: nowrap;
   }
 
   .home-dates-card .date-new {
-    white-space: normal;
+    white-space: nowrap;
   }
 
   .tpc-members-box {
