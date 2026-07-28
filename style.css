@@ -848,7 +848,16 @@ main p {
 }
 
 .home-dates-card .table td.text-end {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
   overflow: visible;
+  white-space: nowrap;
+}
+
+.home-dates-card .table td.text-end > span {
+  flex: none;
+  max-width: none;
   white-space: nowrap;
 }
 
