@@ -826,16 +826,29 @@ main p {
 }
 
 .home-dates-card .table {
+  display: block;
   width: 100%;
-  table-layout: fixed;
+  table-layout: auto;
 }
 
-.home-dates-card .table th {
-  width: 58%;
+.home-dates-card .table tbody {
+  display: block;
 }
 
+.home-dates-card .table tr {
+  display: grid;
+  grid-template-columns: minmax(0, 58%) minmax(0, 42%);
+}
+
+.home-dates-card .table th,
 .home-dates-card .table td {
-  width: 42%;
+  display: block;
+  width: auto;
+  min-width: 0;
+}
+
+.home-dates-card .table td.text-end {
+  white-space: normal;
 }
 
 .home-dates-card .deadline-dates {
@@ -1364,15 +1377,17 @@ main p {
   }
 
   .home-dates-card .table {
-    table-layout: fixed;
+    display: block;
+    table-layout: auto;
   }
 
-  .home-dates-card .table th {
-    width: 45%;
+  .home-dates-card .table tr {
+    grid-template-columns: minmax(0, 45%) minmax(0, 55%);
   }
 
+  .home-dates-card .table th,
   .home-dates-card .table td.text-end {
-    width: 55%;
+    width: auto;
     white-space: normal;
   }
 
