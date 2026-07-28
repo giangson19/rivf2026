@@ -799,13 +799,14 @@ main p {
 }
 
 .dates-card .table td.text-end {
-  text-align: left;
+  text-align: right;
   font-weight: 400;
   color: var(--text-strong);
 }
 
 .date-old {
   color: var(--text-muted);
+  margin-right: 0.65rem;
   text-decoration: line-through;
 }
 
@@ -816,12 +817,15 @@ main p {
 }
 
 .deadline-dates {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
   white-space: normal;
 }
 
 .deadline-dates .date-old,
 .deadline-dates .date-new {
-  display: block;
+  display: inline;
 }
 
 .content-group {
@@ -1332,10 +1336,6 @@ main p {
   .content-box > .table:not(.registration-fees-table) td.deadline-dates,
   .content-box-small > .table td.deadline-dates {
     white-space: normal;
-  }
-
-  .deadline-dates .date-old {
-    margin-right: 0;
   }
 
   .tpc-members-box {
