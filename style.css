@@ -799,7 +799,7 @@ main p {
 }
 
 .dates-card .table td.text-end {
-  text-align: right;
+  text-align: left;
   font-weight: 400;
   color: var(--text-strong);
 }
