@@ -825,6 +825,19 @@ main p {
   font-size: 15.5px;
 }
 
+.home-dates-card .table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.home-dates-card .table th {
+  width: 58%;
+}
+
+.home-dates-card .table td {
+  width: 42%;
+}
+
 .home-dates-card .deadline-dates {
   white-space: normal;
 }
@@ -1350,7 +1363,24 @@ main p {
     font-size: 14.5px;
   }
 
+  .home-dates-card .table {
+    table-layout: fixed;
+  }
+
+  .home-dates-card .table th {
+    width: 45%;
+  }
+
+  .home-dates-card .table td.text-end {
+    width: 55%;
+    white-space: normal;
+  }
+
   .home-dates-card .table td.deadline-dates {
+    white-space: normal;
+  }
+
+  .home-dates-card .date-new {
     white-space: normal;
   }
 
