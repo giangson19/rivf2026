@@ -820,6 +820,21 @@ main p {
   white-space: nowrap;
 }
 
+.home-dates-card .table th,
+.home-dates-card .table td {
+  font-size: 15.5px;
+}
+
+.home-dates-card .deadline-dates {
+  white-space: normal;
+}
+
+.home-dates-card .deadline-dates .date-old,
+.home-dates-card .deadline-dates .date-new {
+  display: block;
+  margin-right: 0;
+}
+
 .content-group {
   display: flex;
   justify-content: space-evenly;
@@ -1328,6 +1343,15 @@ main p {
   .content-box > .table:not(.registration-fees-table) td.deadline-dates,
   .content-box-small > .table td.deadline-dates {
     white-space: nowrap;
+  }
+
+  .home-dates-card .table th,
+  .home-dates-card .table td {
+    font-size: 14.5px;
+  }
+
+  .home-dates-card .table td.deadline-dates {
+    white-space: normal;
   }
 
   .tpc-members-box {
