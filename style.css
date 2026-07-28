@@ -765,15 +765,15 @@ main p {
 
 .dates-card .table {
   margin: 0;
-  table-layout: fixed;
+  table-layout: auto;
 }
 
 .dates-card .table th {
-  width: 62%;
+  width: auto;
 }
 
 .dates-card .table td {
-  width: 38%;
+  width: 1%;
 }
 
 .dates-card .table th,
@@ -817,15 +817,7 @@ main p {
 }
 
 .deadline-dates {
-  display: flex;
-  justify-content: flex-end;
-  align-items: baseline;
-  white-space: normal;
-}
-
-.deadline-dates .date-old,
-.deadline-dates .date-new {
-  display: inline;
+  white-space: nowrap;
 }
 
 .content-group {
@@ -1310,7 +1302,7 @@ main p {
 
   .dates-card .table {
     display: table;
-    table-layout: fixed;
+    table-layout: auto;
     overflow: visible;
     width: 100%;
   }
@@ -1324,18 +1316,18 @@ main p {
   }
 
   .dates-card .table th {
-    width: 50%;
+    width: auto;
   }
 
   .dates-card .table td.text-end {
-    width: 50%;
+    width: 1%;
     white-space: nowrap;
   }
 
   .dates-card .table td.deadline-dates,
   .content-box > .table:not(.registration-fees-table) td.deadline-dates,
   .content-box-small > .table td.deadline-dates {
-    white-space: normal;
+    white-space: nowrap;
   }
 
   .tpc-members-box {
