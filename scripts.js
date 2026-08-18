@@ -63,7 +63,7 @@ function loadComponents() {
 
   footer = `
     <footer>
-        <p>RIVF 2026 &nbsp;|&nbsp; December 18–20, 2026 &nbsp;|&nbsp; Hanoi, Vietnam &nbsp;|&nbsp; Hosted by VinUniversity &nbsp;|&nbsp; <a href="http://www.rivf2026.org">www.rivf2026.org</a></p>
+        <p>RIVF 2026 &nbsp;|&nbsp; December 18–20, 2026 &nbsp;|&nbsp; Hanoi, Vietnam &nbsp;|&nbsp; Hosted by VinUniversity &nbsp;|&nbsp; <a href="https://www.rivf2026.org">www.rivf2026.org</a></p>
         <p style="margin-top:0.4rem;font-size:0.8rem;">© 2026 RIVF 2026 Organizing Committee. All rights reserved.</p>
     </footer>
     `;
