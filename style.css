@@ -883,6 +883,15 @@ main p {
   color: var(--text-strong);
 }
 
+/* The `*` reset at the top of this file sets font-size on every element
+   directly, so these spans take 16px and ignore the smaller size set on the
+   cell around them - the label and its date ended up different sizes. */
+.date-old,
+.date-new,
+.date-value {
+  font-size: inherit;
+}
+
 .date-old {
   color: var(--text-muted);
   margin-right: 0.65rem;
