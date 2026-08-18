@@ -563,6 +563,15 @@ main p {
   margin: 16px 0;
 }
 
+/* Submit and website belong to the same session: closer than the paragraph
+   gap around them, but with enough air that they don't read as one wrapped
+   line. */
+.session-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
 .content-box ol {
   padding-left: 1.5rem;
   margin-left: 0.5rem;
