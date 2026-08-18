@@ -917,6 +917,8 @@ main p {
 .home-dates-card .table tr {
   display: grid;
   grid-template-columns: minmax(0, 58%) minmax(0, 42%);
+  align-items: start;
+  column-gap: 10px;
 }
 
 .home-dates-card .table th,
@@ -1474,7 +1476,15 @@ main p {
     grid-template-columns: minmax(0, 45%) minmax(0, 55%);
   }
 
-  .home-dates-card .table th,
+  /* Labels wrap; only the dates stay unbroken. Sharing one nowrap rule made a
+     long label ("Paper Submission Deadline (Extended)") overrun its column and
+     collide with the date beside it. */
+  .home-dates-card .table th {
+    width: auto;
+    white-space: normal;
+    hyphens: none;
+  }
+
   .home-dates-card .table td.text-end {
     width: auto;
     white-space: nowrap;
