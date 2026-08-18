@@ -22,6 +22,9 @@ html {
   --surface-blue: #eff6ff;
   --line: #e2e8f0;
   --line-soft: #eef2f7;
+  --surface-amber: #fffbeb;
+  --line-amber: #fde68a;
+  --accent-amber: #b45309;
   --card-radius: 6px;
   --control-radius: 5px;
   --card-padding-x: 20px;
@@ -609,6 +612,13 @@ main p {
   border-bottom: 1px solid var(--line);
 }
 
+/* Value column in the plain card tables (dates.html, registration.html).
+   .dates-card has its own rule further down — keep the two in sync. */
+.content-box > .table:not(.registration-fees-table) td.text-end,
+.content-box-small > .table td.text-end {
+  text-align: right;
+}
+
 .table-scroll {
   max-width: 100%;
   overflow-x: auto;
@@ -724,6 +734,75 @@ main p {
 }
 
 /* Important Dates highlight card */
+/* Status notice — flags a call/deadline that is closed or otherwise no longer
+   open. Sits at the top of a page, using the same card language as
+   .content-box but with an amber accent so it reads as a status, not content. */
+.status-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  margin: 20px 0 16px;
+  padding: 14px var(--card-padding-x);
+  background: var(--surface-amber);
+  border: 1px solid var(--line-amber);
+  border-left: 4px solid var(--accent-amber);
+  border-radius: var(--card-radius);
+}
+
+.status-notice > i {
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--accent-amber);
+}
+
+.status-notice-title {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.status-notice-title .status-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-amber);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+
+.status-notice p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.status-notice a {
+  color: var(--brand-blue);
+  font-weight: 700;
+}
+
+@media screen and (max-width: 600px) {
+  .status-notice {
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .status-notice-title .status-badge {
+    display: block;
+    width: fit-content;
+    margin: 5px 0 0;
+  }
+}
+
 .dates-card {
   width: 100%;
   margin: 0;

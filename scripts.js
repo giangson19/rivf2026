@@ -31,7 +31,7 @@ function loadComponents() {
             <li><a href="#">Authors</a>
                 <ul class="dropdown">
                     <li><a href="call-for-papers.html">Call for Papers</a></li>
-                    <li><a href="call-for-special-sessions.html">Call for Workshops</a></li>
+                    <li><a href="call-for-special-sessions.html">Call for Special Sessions</a></li>
                     <li><a href="call-for-tutorials.html">Call for Tutorials</a></li>
                     <li><a href="call-for-doctoral-consortium.html">Doctoral Consortium</a></li>
                     <!-- <li><a href="presentation-guidelines.html">Presentation Guidelines</a></li> -->
@@ -42,6 +42,7 @@ function loadComponents() {
                 <ul class="dropdown">
                     <li><a href="program.html">Program</a></li>
                     <li><a href="keynote-speakers.html">Keynote Speakers</a></li>
+                    <li><a href="special-sessions.html">Special Sessions</a></li>
                     <li><a href="tutorials.html">Tutorials</a></li>
                     <li><a href="session-chair-guidelines.html">Session Chair Guidelines</a></li>
                 </ul>
@@ -112,6 +113,7 @@ function loadComponents() {
     "camera-ready.html": "Authors",
     "program.html": "Program",
     "keynote-speakers.html": "Program",
+    "special-sessions.html": "Program",
     "tutorials.html": "Program",
     "session-chair-guidelines.html": "Program",
     "venue.html": "Venue/Travel",
