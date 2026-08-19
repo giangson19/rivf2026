@@ -586,6 +586,15 @@ main p {
   text-decoration: none;
 }
 
+/* The `*` reset sets font-size on every element, so a link inside a heading
+   drops to 16px and the heading shrinks. Same trap as the date spans. */
+h1 > a,
+h2 > a,
+h3 > a,
+h4 > a {
+  font-size: inherit;
+}
+
 .content-box h3 > a:hover,
 .content-box h3 > a:focus-visible,
 .content-box-small h3 > a:hover,
