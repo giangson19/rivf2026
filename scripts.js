@@ -48,7 +48,7 @@ function loadComponents() {
                 </ul>
             </li>
             <li><a href="registration.html">Registration</a></li>
-            <li><a href="call-for-sponsors.html">Sponsors</a></li>
+            <li><a href="call-for-sponsors.html">Call for Sponsors</a></li>
             <li><a href="venue.html">Venue/Travel</a>
                 <ul class="dropdown">
                     <li><a href="venue.html">Conference Venue</a></li>

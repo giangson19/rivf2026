@@ -1217,6 +1217,29 @@ h4 > a {
 }
 
 /* Tablet and below */
+/* Just above the hamburger breakpoint the bar has no slack: with "Call for
+   Sponsors" in it the row wraps and the Submit Paper button drops to a second
+   line. Trim the per-item spacing across that band instead of collapsing to
+   the mobile menu this early. */
+@media only screen and (min-width: 1025px) and (max-width: 1260px) {
+  nav ul li {
+    margin: 0 2px;
+  }
+
+  nav ul li a {
+    padding: 8px 9px;
+  }
+
+  nav ul li.active > a:not(.link-btn)::after {
+    left: 10px;
+    right: 10px;
+  }
+
+  .link-btn {
+    padding: 10px 12px;
+  }
+}
+
 @media only screen and (max-width: 1024px) {
   nav {
     position: relative;
