@@ -1007,7 +1007,11 @@ h4 > a {
 
 .brochure-pages img {
   display: block;
+  /* A4 portrait: at the full column width these ran past 1000px on a wide
+     screen, far bigger than the page needs to be readable. */
   width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
   height: auto;
   border: 1px solid var(--line);
   border-radius: var(--card-radius);
