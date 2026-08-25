@@ -996,6 +996,98 @@ h4 > a {
   margin-right: 0;
 }
 
+/* Sponsorship brochure rendered as page images, so the whole document reads
+   inline instead of forcing a download to see it. */
+.brochure-pages {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.brochure-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+/* Download link for the original file, alongside the inline pages. */
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 4px;
+  padding: 11px 18px;
+  background: var(--brand-blue);
+  border-radius: var(--control-radius);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.download-btn:hover,
+.download-btn:focus-visible {
+  background: var(--brand-blue-dark);
+}
+
+.text-page a.download-btn {
+  color: #fff;
+}
+
+.download-btn > i {
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.download-note {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Benefit names need to wrap; the tier columns stay narrow and centred. */
+.sponsor-table th,
+.sponsor-table td {
+  white-space: normal;
+  padding: 0.7rem 0.75rem;
+}
+
+.sponsor-table thead th {
+  background-color: var(--surface-subtle);
+  text-align: center;
+}
+
+.sponsor-table thead th:first-child {
+  text-align: left;
+}
+
+.sponsor-table tbody td {
+  text-align: center;
+  width: 15%;
+}
+
+.sponsor-table tbody th {
+  width: 55%;
+  font-weight: 400;
+}
+
+.sponsor-table .tier-price td {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.sponsor-table .yes {
+  color: var(--brand-blue);
+  font-weight: 700;
+}
+
+.sponsor-table .no {
+  color: var(--text-muted);
+}
+
 .content-group {
   display: flex;
   justify-content: space-evenly;
