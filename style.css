@@ -1042,13 +1042,25 @@ h4 > a {
   color: #fff;
 }
 
+.download-block {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
 .download-note {
-  margin: 4px 0 0;
   font-size: 0.9rem;
   color: var(--text-muted);
 }
 
 /* Benefit names need to wrap; the tier columns stay narrow and centred. */
+.sponsor-table {
+  /* Below this the benefit column crushes; .table-scroll pans instead,
+     the same way the registration fee table behaves. */
+  min-width: 620px;
+}
+
 .sponsor-table th,
 .sponsor-table td {
   white-space: normal;
