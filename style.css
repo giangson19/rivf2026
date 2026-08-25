@@ -1014,46 +1014,6 @@ h4 > a {
   box-shadow: var(--card-shadow);
 }
 
-/* Download link for the original file, alongside the inline pages. */
-.download-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin: 6px 0 4px;
-  padding: 11px 18px;
-  background: var(--brand-blue);
-  border-radius: var(--control-radius);
-  color: #fff;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.download-btn:hover,
-.download-btn:focus-visible {
-  background: var(--brand-blue-dark);
-}
-
-.text-page a.download-btn {
-  color: #fff;
-}
-
-.download-btn > i {
-  font-size: 1.15rem;
-  color: #fff;
-}
-
-.download-block {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 14px;
-}
-
-.download-note {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
 /* Benefit names need to wrap; the tier columns stay narrow and centred. */
 .sponsor-table {
   /* Below this the benefit column crushes; .table-scroll pans instead,
