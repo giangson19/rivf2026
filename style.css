@@ -999,7 +999,19 @@ h4 > a {
 /* Tutorial schedule: four columns, one of them a long description, so the
    cells wrap and .table-scroll pans on narrow screens. */
 .schedule-table {
-  min-width: 720px;
+  min-width: 820px;
+}
+
+/* Session names read badly broken mid-phrase, so give that column room;
+   the description column takes whatever is left. */
+.schedule-table th:nth-child(2),
+.schedule-table td:nth-child(2) {
+  min-width: 225px;
+}
+
+.schedule-table th:nth-child(4),
+.schedule-table td:nth-child(4) {
+  min-width: 115px;
 }
 
 .schedule-table th,
