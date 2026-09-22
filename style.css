@@ -996,6 +996,29 @@ h4 > a {
   margin-right: 0;
 }
 
+/* Tutorial schedule: four columns, one of them a long description, so the
+   cells wrap and .table-scroll pans on narrow screens. */
+.schedule-table {
+  min-width: 720px;
+}
+
+.schedule-table th,
+.schedule-table td {
+  white-space: normal;
+  padding: 0.7rem 0.75rem;
+  vertical-align: top;
+}
+
+.schedule-table thead th {
+  background-color: var(--surface-subtle);
+  text-align: left;
+}
+
+.schedule-table td:first-child,
+.schedule-table th:first-child {
+  white-space: nowrap;
+}
+
 /* Sponsorship brochure rendered as page images, so the whole document reads
    inline instead of forcing a download to see it. */
 .brochure-pages {
