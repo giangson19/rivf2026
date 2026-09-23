@@ -68,8 +68,10 @@
 
         <div class="content-box">
           <h3>
-            Serving LLMs Efficiently with vLLM: From Core Concepts to
-            Real-World Optimization
+            <a href="tutorial-vllm.html"
+              >Serving LLMs Efficiently with vLLM: From Core Concepts to
+              Real-World Optimization</a
+            >
           </h3>
           <p>
             <strong>Format:</strong> Half-day, four hours including a break,
@@ -78,6 +80,12 @@
           <p>
             <strong>Instructors:</strong> Dr. Thanh Tuan Dao, Loc Tran, and Anh
             Cao (Moreh Vietnam)
+          </p>
+          <p class="session-meta">
+            <span
+              ><strong>Details:</strong>
+              <a href="tutorial-vllm.html">Schedule, labs and instructors</a></span
+            >
           </p>
           <p>
             vLLM has become the default open-source engine for serving LLMs, but
@@ -89,197 +97,6 @@
             precision, and measure results honestly. Examples are drawn from
             Moreh-vLLM, Moreh's in-house vLLM development effort, but every
             technique is general and applies to any vLLM deployment.
-          </p>
-        </div>
-
-        <h2>Schedule</h2>
-        <p>
-          Lectures run for 130 minutes (Parts I–II 65 minutes, Parts III–IV 65
-          minutes) and labs for 60 minutes. The main content is
-          hardware-neutral; AMD is the recurring example.
-        </p>
-
-        <div class="table-scroll">
-          <table class="table schedule-table">
-            <thead>
-              <tr>
-                <th scope="col">Time</th>
-                <th scope="col">Session</th>
-                <th scope="col">What we cover</th>
-                <th scope="col">Format</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>8:30–8:40</td>
-                <td>Opening</td>
-                <td>
-                  Why serving cost matters; agenda; intro to Moreh and
-                  Moreh-vLLM; lab environment login
-                </td>
-                <td>Framing</td>
-              </tr>
-              <tr>
-                <td>8:40–9:15</td>
-                <td>Part I — LLM inference and how vLLM works</td>
-                <td>
-                  Prefill vs. decode; why decode is memory-bound; KV cache and
-                  PagedAttention; continuous batching; vLLM architecture
-                  (engine, scheduler, model runner, kernels)
-                </td>
-                <td>Lecture</td>
-              </tr>
-              <tr>
-                <td>9:15–9:45</td>
-                <td>Part II — Using vLLM well</td>
-                <td>
-                  Prefix caching, chunked prefill, speculative decoding,
-                  quantized models, tensor/pipeline parallelism; reading vLLM's
-                  metrics; common configuration mistakes
-                </td>
-                <td>Lecture</td>
-              </tr>
-              <tr>
-                <td>9:45–10:05</td>
-                <td>Lab 1 — KV cache and batching in action</td>
-                <td>
-                  Serve a small model on MI250; vary concurrency; watch KV cache
-                  usage, batch size, TTFT/TPOT; toggle prefix caching and
-                  chunked prefill
-                </td>
-                <td>Hands-on</td>
-              </tr>
-              <tr>
-                <td>10:05–10:20</td>
-                <td>Coffee break</td>
-                <td></td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>10:20–10:50</td>
-                <td>Part III — Finding the bottleneck</td>
-                <td>
-                  Compute vs. memory bandwidth vs. scheduling vs. CPU overhead;
-                  tools (torch profiler, rocprof, vLLM tracing); benchmark
-                  metrics (TTFT, TPOT, goodput); misleading-number pitfalls.
-                  Case: profiling Moreh-vLLM releases
-                </td>
-                <td>Lecture and case study</td>
-              </tr>
-              <tr>
-                <td>10:50–11:10</td>
-                <td>Lab 2 — Profile two workloads</td>
-                <td>
-                  Long-prompt/short-output vs. short-prompt/long-output; profile
-                  both; identify which is compute-bound and which is
-                  memory-bound
-                </td>
-                <td>Hands-on</td>
-              </tr>
-              <tr>
-                <td>11:10–11:45</td>
-                <td>Part IV — Optimizing inside vLLM</td>
-                <td>
-                  (1) Kernels: attention, GEMM, MoE; Triton vs. vendor libraries
-                  vs. hand-tuned; NVIDIA/AMD portability. (2) Scheduler and KV
-                  cache: batching policy, block size, fragmentation. (3)
-                  Precision: INT8/INT4/FP8 weights and KV cache; what to
-                  quantize. Case: porting and tuning vLLM for AMD Instinct
-                </td>
-                <td>Lecture and case studies</td>
-              </tr>
-              <tr>
-                <td>11:45–12:05</td>
-                <td>Lab 3 — Change one thing, measure it</td>
-                <td>
-                  Swap attention backend, change block size, some other
-                  performance factors or load an INT8/INT4 (GPTQ/AWQ) version of
-                  the model; compare throughput and output quality
-                </td>
-                <td>Hands-on</td>
-              </tr>
-              <tr>
-                <td>12:05–12:25</td>
-                <td>Discussion and Q&amp;A</td>
-                <td>Attendees' deployment problems; research opportunities</td>
-                <td>Discussion</td>
-              </tr>
-              <tr>
-                <td>12:25–12:30</td>
-                <td>Closing</td>
-                <td>
-                  Takeaways; reading list; getting involved with vLLM and
-                  Moreh-vLLM
-                </td>
-                <td>Closing</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2>Hands-on Component</h2>
-        <p>
-          Labs run on AMD Instinct MI250 GPUs provided by Moreh, accessed
-          through a browser (JupyterHub); attendees need only a laptop with a
-          browser. Each GCD is shared by four to six attendees. Notebooks are
-          guided: the environment is pre-started and attendees change one
-          setting and observe. A recorded run of each lab serves as fallback. A
-          teaching assistant from Moreh Vietnam supports the labs.
-        </p>
-
-        <h2>Instructors</h2>
-
-        <div class="content-box">
-          <h3>Dr. Thanh Tuan Dao — Head of Moreh Vietnam</h3>
-          <p>
-            Thanh Tuan Dao is Head of Moreh Vietnam, where he leads the
-            engineering team behind Moreh-vLLM, Moreh's internal vLLM engine for
-            heterogeneous AI accelerators, as well as a range of LLM inference
-            optimization projects built on vLLM and SGLang. Since joining Moreh
-            in 2021, he has contributed across the company's AI infrastructure
-            stack, from the MoAI platform and Moreh's PyTorch-compatible deep
-            learning framework for large-scale AMD GPU clusters to quantization
-            and LLM serving systems, and now leads performance engineering for
-            Moreh's LLM inference deployments with enterprise and telecom
-            customers. His research interests include GPU performance modeling
-            and auto-tuning, compiler optimization for deep learning, and
-            efficient LLM serving; his work has appeared at PLDI, SC, ASPLOS,
-            and MASCOTS, and in IEEE Transactions on Parallel and Distributed
-            Systems and IEEE Access. He received his Ph.D. and M.S. in Computer
-            Science and Engineering from Seoul National University and his B.S.
-            in Computer Science from VNU University of Engineering and
-            Technology.
-          </p>
-        </div>
-
-        <div class="content-box">
-          <h3>Loc Tran — Engineering Manager, Moreh Vietnam</h3>
-          <p>
-            Loc Tran is an ML systems engineer and Engineering Manager at Moreh
-            Vietnam, where he leads the AI System team. He is the lead developer
-            of Moreh-vLLM, Moreh's internal vLLM engine for heterogeneous AI
-            accelerators, spanning AMD and NVIDIA GPUs as well as NPUs. His
-            technical interests span deep learning frameworks and the
-            programming languages, compilers and runtimes that support them. He
-            works most closely on quantization, KV cache management, parallelism
-            strategies for LLM serving, and performance portability across
-            accelerator vendors. He graduated from the Talented Program in
-            Computer Science at Hanoi University of Science and Technology.
-          </p>
-        </div>
-
-        <div class="content-box">
-          <h3>Anh Cao — GPU Team Lead, Moreh Vietnam</h3>
-          <p>
-            Anh Cao is a GPU engineer at Moreh Vietnam, where he leads the GPU
-            team and optimizes LLM inference on Moreh-vLLM, Moreh's internal
-            vLLM engine for heterogeneous AI accelerators. His technical
-            interests lie in GPU architecture and high-performance kernel
-            programming. He works most closely on performance profiling and
-            analysis for LLM serving on AMD and NVIDIA GPUs, writing custom GPU
-            kernels for performance-critical operators such as attention, GEMM
-            and MoE, and tuning vendor-library kernels. He graduated in Computer
-            Science from Hanoi University of Science and Technology.
           </p>
         </div>
 
