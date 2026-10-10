@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Humanoid Robot Simulation with Isaac GR00T and Newton – RIVF 2026</title>
+    <link
+      rel="icon"
+      type="image/webp"
+      href="images/gallery/vinuni_favicon.webp"
+    />
+    <link rel="stylesheet" href="style.css?v=20260922-tutorial2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main>
+      <section class="text-page">
+        <h1>
+          Hands-On Humanoid Robot Simulation With NVIDIA Isaac GR00T and Newton
+        </h1>
+
+        <p class="page-meta">
+          Hanoi, Vietnam &nbsp;|&nbsp; December 18–20, 2026 &nbsp;|&nbsp;
+          VinUniversity (VinUni) &nbsp;|&nbsp;
+          <a href="https://www.rivf2026.org">www.rivf2026.org</a>
+        </p>
+
+        <p>
+          This tutorial is part of the RIVF 2026 programme. It runs as a
+          half-day, simulation-only laboratory of four hours for up to 60
+          learners, delivered by NVIDIA. See
+          <a href="tutorials.html">Tutorials</a> for the full list of accepted
+          tutorials.
+        </p>
+
+        <div class="dates-card">
+          <div class="dates-card-header">
+            <span class="label">Important Dates</span>
+            <span class="tentative">(Tentative)</span>
+          </div>
+          <table class="table">
+            <tbody>
+              <tr>
+                <th scope="row">Tutorial Date</th>
+                <td class="text-end">December 18, 2026</td>
+              </tr>
+              <tr>
+                <th scope="row">Tutorial Time</th>
+                <td class="text-end">To be confirmed</td>
+              </tr>
+              <tr>
+                <th scope="row">Conference Dates</th>
+                <td class="text-end">December 18–20, 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Scope</h2>
+        <p>
+          A four-hour, simulation-only laboratory for researchers, graduate
+          students and robotics engineers. The first two hours adapt NVIDIA's AI
+          Day Singapore Isaac GR00T lab: learners inspect a Unitree G1
+          apple-to-plate scene in Isaac Sim and Isaac Lab-Arena, work with
+          demonstration data, and evaluate a GR00T 1.7 policy. The next two
+          hours use Newton Fundamentals to build and control physics
+          simulations. The GR00T G1 scene uses PhysX; Newton is taught as a
+          separate hands-on track.
+        </p>
+
+        <h2>Audience and Prerequisites</h2>
+        <p>
+          Graduate students, faculty, R&amp;D and robotics developers.
+          Participants need intermediate Python, Linux terminal and Docker
+          experience, and basic machine learning concepts; robotics or
+          simulation experience helps. No physical robot is required.
+        </p>
+
+        <h2>Learning Outcomes</h2>
+        <ul>
+          <li>Validate a G1 simulation.</li>
+          <li>
+            Trace demonstrations through LeRobot to GR00T policy evaluation.
+          </li>
+          <li>
+            Run Newton simulation, robot control, inverse kinematics and coupled
+            manipulation exercises.
+          </li>
+        </ul>
+
+        <h2>Schedule</h2>
+        <p>
+          The session is split evenly between the two modules. Times below
+          follow the proposed 08:30–12:30 start; the exact start and end time
+          are to be confirmed with the organizers.
+        </p>
+
+        <h3>Module 1 — Isaac Sim and GR00T simulation (120 minutes)</h3>
+        <div class="table-scroll">
+          <table class="table schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Activity and participant output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>08:30–08:45</td>
+                <td>
+                  Introduce the simulation-only G1 pick-and-place workflow and
+                  the scene's success criterion.
+                </td>
+              </tr>
+              <tr>
+                <td>08:45–09:10</td>
+                <td>
+                  Launch the prepared Isaac Sim and Isaac Lab-Arena environment;
+                  validate the G1 scene and inspect task configuration.
+                </td>
+              </tr>
+              <tr>
+                <td>09:10–09:35</td>
+                <td>
+                  Observe instructor teleoperation and whole-body control;
+                  inspect recorded HDF5 demonstrations and observations.
+                </td>
+              </tr>
+              <tr>
+                <td>09:35–09:55</td>
+                <td>
+                  Convert a provided demonstration sample to LeRobot format;
+                  review GR00T 1.7 post-training configuration.
+                </td>
+              </tr>
+              <tr>
+                <td>09:55–10:20</td>
+                <td>
+                  Run a supplied GR00T checkpoint in closed-loop Arena
+                  evaluation; compute success rate and inspect failures.
+                </td>
+              </tr>
+              <tr>
+                <td>10:20–10:30</td>
+                <td>
+                  Review outputs, questions and transition to Newton's separate
+                  environment.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Provided data and a trained checkpoint make live evaluation achievable
+          in two hours. Full GR00T post-training is explained but is not a timed
+          participant exercise.
+        </p>
+
+        <h3>Module 2 — Newton Fundamentals (120 minutes)</h3>
+        <div class="table-scroll">
+          <table class="table schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Activity and participant output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10:30–10:40</td>
+                <td>
+                  Open the prebuilt Newton lab; identify ModelBuilder, State,
+                  Control, Contacts and Solver.
+                </td>
+              </tr>
+              <tr>
+                <td>10:40–11:05</td>
+                <td>
+                  Build a box-and-sphere scene, step physics and compare
+                  execution with CUDA graph capture.
+                </td>
+              </tr>
+              <tr>
+                <td>11:05–11:30</td>
+                <td>
+                  Load a Franka arm; apply joint forces and position targets,
+                  then compare motion.
+                </td>
+              </tr>
+              <tr>
+                <td>11:30–11:55</td>
+                <td>
+                  Use inverse kinematics to drive an end-effector target and
+                  inspect the resulting pose path.
+                </td>
+              </tr>
+              <tr>
+                <td>11:55–12:20</td>
+                <td>
+                  Run a coupled rigid-arm and deformable-cable manipulation
+                  example and inspect solver behaviour.
+                </td>
+              </tr>
+              <tr>
+                <td>12:20–12:30</td>
+                <td>
+                  Review runnable scripts and results; questions and next steps.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Take-home outputs: runnable Newton lesson scripts, a G1 rollout and
+          success-rate summary, slides, a reading list and troubleshooting
+          notes.
+        </p>
+
+        <h2>Hands-on Component</h2>
+        <p>
+          The lab is planned for up to 60 attendees working in 30 pairs, with a
+          lead instructor and two facilitators. NVIDIA will prepare and rehearse
+          separate GR00T and Newton environments, pre-stage the dataset,
+          checkpoint and lesson assets, and share participant instructions. The
+          GR00T simulation path calls for Linux, Docker and an RTX-class GPU;
+          live post-training needs at least 48 GB of VRAM, so it is demonstrated
+          through configuration rather than completed in the session.
+        </p>
+
+        <h2>Instructors</h2>
+
+        <div class="content-box">
+          <h3>Herman Wu — Principal Instructor, NVIDIA Deep Learning Institute</h3>
+          <p>Technical presenter and training supporter.</p>
+        </div>
+
+        <div class="content-box">
+          <h3>
+            Dr. Quan Tran Minh — Senior Developer Relations Manager, Asia
+            Pacific South, NVIDIA
+          </h3>
+          <p>Corresponding author and local programme lead.</p>
+        </div>
+
+        <p>
+          Module 1 is based on NVIDIA's four-hour GR00T hands-on lab at AI Day
+          Singapore (22 September 2026); Module 2 follows NVIDIA's two-hour
+          Newton Fundamentals curriculum. The final instructor and teaching
+          assistant roster is to be confirmed.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For inquiries, please contact:
+          <a href="mailto:rivf2026@vinuni.edu.vn">rivf2026@vinuni.edu.vn</a>
+        </p>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+  </body>
+</html>

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision-Language Models for Document Intelligence – RIVF 2026</title>
+    <link
+      rel="icon"
+      type="image/webp"
+      href="images/gallery/vinuni_favicon.webp"
+    />
+    <link rel="stylesheet" href="style.css?v=20260922-tutorial2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main>
+      <section class="text-page">
+        <h1>
+          Adapting Vision-Language Models for Low-Resource Document
+          Intelligence: A Vietnamese Case Study
+        </h1>
+
+        <p class="page-meta">
+          Hanoi, Vietnam &nbsp;|&nbsp; December 18–20, 2026 &nbsp;|&nbsp;
+          VinUniversity (VinUni) &nbsp;|&nbsp;
+          <a href="https://www.rivf2026.org">www.rivf2026.org</a>
+        </p>
+
+        <p>
+          This tutorial is part of the RIVF 2026 programme. It runs as a
+          half-day session of three and a half to four hours, combining lectures
+          with guided practical exercises, delivered by CMC OpenAI. See
+          <a href="tutorials.html">Tutorials</a> for the full list of accepted
+          tutorials.
+        </p>
+
+        <div class="dates-card">
+          <div class="dates-card-header">
+            <span class="label">Important Dates</span>
+            <span class="tentative">(Tentative)</span>
+          </div>
+          <table class="table">
+            <tbody>
+              <tr>
+                <th scope="row">Tutorial Date</th>
+                <td class="text-end">To be announced</td>
+              </tr>
+              <tr>
+                <th scope="row">Conference Dates</th>
+                <td class="text-end">December 18–20, 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Scope and Motivation</h2>
+        <p>
+          This tutorial presents a practical methodology for adapting
+          vision-language models (VLMs) to document understanding when
+          high-quality task-specific data is scarce. Vietnamese documents
+          provide the running case study, while the methods apply to other
+          low-resource languages and specialized document collections. The
+          central question is how to establish whether adaptation improves
+          document accuracy enough to justify its data, training, and deployment
+          costs.
+        </p>
+        <p>
+          Vietnamese forms, invoices, and administrative documents expose
+          challenges that generic benchmarks can obscure: diacritics and Unicode
+          normalization, mixed Vietnamese–English content, degraded scans, dense
+          tables, and changing layouts. The tutorial connects dataset
+          engineering, supervised adaptation, and controlled evaluation so that
+          participants can distinguish useful improvements from template
+          memorization or superficial gains in output formatting.
+        </p>
+        <p>
+          The technical core covers supervised fine-tuning, implemented through
+          full-parameter updates or parameter-efficient methods such as LoRA and
+          QLoRA. Participants compare adapted models with prompting and
+          OCR-based baselines, inspect errors on unseen layouts, and consider
+          how validation and human review fit into an operational system. The
+          focus is a reusable experimental workflow, illustrated through
+          Vietnamese key information extraction, rather than a survey of model
+          releases.
+        </p>
+
+        <h2>Audience and Prerequisites</h2>
+        <p>
+          The tutorial is intended for graduate students and researchers in NLP,
+          computer vision, multimodal learning, and document analysis, as well
+          as engineers building OCR, information extraction, and enterprise
+          document systems. Participants should understand basic deep learning
+          and Transformers and be comfortable reading Python. Previous document
+          AI or multimodal training experience is helpful but not required.
+        </p>
+
+        <h2>Learning Objectives</h2>
+        <ul>
+          <li>
+            Compare OCR pipelines and end-to-end VLMs, and decide when prompting
+            or model adaptation is appropriate.
+          </li>
+          <li>
+            Construct multimodal instruction data with consistent schemas,
+            explicit missing-value rules, and leakage-resistant document splits.
+          </li>
+          <li>
+            Configure and interpret a small LoRA or QLoRA adaptation experiment,
+            including image resolution, target modules, and memory trade-offs.
+          </li>
+          <li>
+            Evaluate recognition, field extraction, document question answering,
+            and structured outputs with task-appropriate metrics.
+          </li>
+          <li>
+            Diagnose overfitting, hallucinated fields, and failures on unseen
+            templates, then select validation and human-review mechanisms.
+          </li>
+        </ul>
+
+        <h2>Schedule</h2>
+        <p>
+          The standard format is 240 minutes including a 10-minute break. A
+          210-minute option retains all six modules and the final discussion,
+          with shorter introductory, data-engineering, and practical segments.
+          Times below are elapsed minutes from the start.
+        </p>
+
+        <div class="table-scroll">
+          <table class="table schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Elapsed</th>
+                <th scope="col">Session</th>
+                <th scope="col">4 hours</th>
+                <th scope="col">3.5 hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>00–30</td>
+                <td>I — From OCR to document intelligence</td>
+                <td>30</td>
+                <td>25</td>
+              </tr>
+              <tr>
+                <td>30–70</td>
+                <td>II — Dataset engineering</td>
+                <td>40</td>
+                <td>30</td>
+              </tr>
+              <tr>
+                <td>70–125</td>
+                <td>III — VLM adaptation</td>
+                <td>55</td>
+                <td>50</td>
+              </tr>
+              <tr>
+                <td>125–135</td>
+                <td>Break</td>
+                <td>10</td>
+                <td>10</td>
+              </tr>
+              <tr>
+                <td>135–180</td>
+                <td>IV — Guided practical exercise</td>
+                <td>45</td>
+                <td>35</td>
+              </tr>
+              <tr>
+                <td>180–210</td>
+                <td>V — Evaluation and failure analysis</td>
+                <td>30</td>
+                <td>30</td>
+              </tr>
+              <tr>
+                <td>210–230</td>
+                <td>VI — System integration</td>
+                <td>20</td>
+                <td>20</td>
+              </tr>
+              <tr>
+                <td>230–240</td>
+                <td>Discussion and Q&amp;A</td>
+                <td>10</td>
+                <td>10</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td>Total minutes</td>
+                <td>240</td>
+                <td>210</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Outline</h2>
+        <ul>
+          <li>
+            <strong>Part I — From OCR to document intelligence.</strong> Compare
+            OCR–layout–extraction pipelines, layout-aware models, and OCR-free
+            VLMs, using Vietnamese examples to examine text fidelity and layout
+            sensitivity, and identify an appropriate baseline.
+          </li>
+          <li>
+            <strong>Part II — Dataset engineering for low-resource
+            documents.</strong> Define transcription, key information
+            extraction, document VQA and table tasks; cover OCR-assisted
+            annotation, human verification, synthetic examples, schema design,
+            normalization, and splits that reduce leakage.
+          </li>
+          <li>
+            <strong>Part III — Adapting vision-language models.</strong> Select
+            a base model on language and OCR capability, resolution, context
+            limits, licensing and compute; compare prompting with supervised
+            fine-tuning using full updates, LoRA or QLoRA, and relate each
+            decision to memory, stability and generalization.
+          </li>
+          <li>
+            <strong>Part IV — Guided Vietnamese document adaptation
+            exercise.</strong> Follow a reproducible key information extraction
+            example on a small, legally shareable Vietnamese invoice or
+            administrative-document collection, comparing base and adapted
+            models on the same held-out documents.
+          </li>
+          <li>
+            <strong>Part V — Evaluation and failure analysis.</strong> Evaluate
+            transcription, field extraction and document VQA with
+            task-appropriate metrics; separate schema compliance from semantic
+            correctness; measure generalization on unseen templates, degraded
+            scans and out-of-domain documents.
+          </li>
+          <li>
+            <strong>Part VI — From adapted model to document system.</strong>
+            Connect extraction to deterministic checks, databases, retrieval and
+            human review; discuss hybrid OCR/VLM routing, schema validation,
+            confidence calibration and exception handling.
+          </li>
+        </ul>
+
+        <h2>Materials and Delivery</h2>
+        <p>
+          Materials comprise slides, an annotated reading list, a reproducible
+          notebook, preprocessing and evaluation utilities, prompt and schema
+          templates, training configurations, and a versioned code repository.
+          Setup instructions will specify the chosen open model, dependency
+          versions, license conditions, and tested hardware requirements before
+          the tutorial.
+        </p>
+        <p>
+          Participants may follow the notebook on a laptop. Model training uses
+          a presenter demonstration or an optional compatible GPU environment;
+          no participant GPU is required to inspect the dataset, evaluate saved
+          predictions, or complete the error-analysis exercise. Prepared
+          checkpoints, cached outputs, and a recorded demonstration provide
+          continuity if network access or live training fails.
+        </p>
+        <p>
+          Only public, synthetic, or appropriately permissioned and
+          de-identified documents will be distributed, and the materials will
+          document dataset provenance, permitted use, preprocessing, splits, and
+          evaluation conventions.
+        </p>
+
+        <h2>Presenter</h2>
+
+        <div class="content-box">
+          <h3>Nguyen Vu Son Lam — CMC OpenAI</h3>
+          <p>
+            The presenter's research portfolio spans document layout analysis,
+            OCR enrichment, and Vietnamese information extraction, connecting
+            classical document-processing methods with the practical questions
+            that arise when adapting multimodal models.
+          </p>
+          <p><strong>Selected publications</strong></p>
+          <ul>
+            <li>
+              Son Lam Nguyen Vu, Tien Dong Nguyen, and Van Hai Pham. "A Robust
+              Component-Based Template Matching Approach Using Document Layout
+              Graph for Extracting Information." IEA/AIE 2024, Lecture Notes in
+              Computer Science, vol. 14748, Springer, 2024, pp. 10–22.
+            </li>
+            <li>
+              Dinh Nguyen Vu, Tien Dong Nguyen, Minh Tuan Dang, Thi Anh Ngoc
+              Ninh, Vu Son Lam Nguyen, Viet Anh Nguyen, and Hoang Dang Nguyen.
+              "Extending OCR Model for Font and Style Classification." CITA
+              2023, Lecture Notes in Networks and Systems, vol. 734, Springer,
+              2023, pp. 193–204.
+            </li>
+            <li>
+              Lam Nguyen, Tien-Dong Nguyen, Minh-Tuan Dang, Dinh-Nguyen Vu,
+              Viet-Anh Nguyen, and Hoang-Dang Nguyen. "An Empirical Study of
+              Information Extraction from Vietnamese Documents." RIVF 2023, pp.
+              539–544.
+            </li>
+          </ul>
+        </div>
+
+        <p>
+          The tutorial also discusses CATI-VLM, a document understanding model
+          developed by CMC Applied Technology Institute, as a dated,
+          source-attributed industry case study of benchmark evidence and the
+          transition from models to document workflows. The hands-on component
+          uses an independently reproducible open-model workflow and does not
+          depend on proprietary CATI-VLM weights or internal CMC datasets.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For inquiries, please contact:
+          <a href="mailto:rivf2026@vinuni.edu.vn">rivf2026@vinuni.edu.vn</a>
+        </p>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+  </body>
+</html>
