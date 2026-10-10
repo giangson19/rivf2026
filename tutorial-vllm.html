@@ -77,6 +77,39 @@
           technique is general and applies to any vLLM deployment.
         </p>
 
+        <h2>Audience and Prerequisites</h2>
+        <p>
+          The tutorial is intended for people who deploy or study LLM serving
+          systems: the closing discussion is built around attendees' own
+          deployment problems and the research opportunities around them. The
+          labs run in a browser, so attendees need only a laptop with a browser;
+          no local GPU is required.
+        </p>
+
+        <h2>Learning Objectives</h2>
+        <ul>
+          <li>
+            Explain how vLLM works: the inference pipeline, the KV cache and
+            PagedAttention, continuous batching, and the engine, scheduler,
+            model runner and kernels.
+          </li>
+          <li>
+            Configure vLLM well with prefix caching, chunked prefill,
+            speculative decoding, quantized models and tensor or pipeline
+            parallelism, and read the metrics it reports.
+          </li>
+          <li>
+            Locate a bottleneck across compute, memory bandwidth, scheduling and
+            CPU overhead using profiling tools and benchmark metrics such as
+            TTFT, TPOT and goodput.
+          </li>
+          <li>
+            Change one serving setting, such as the attention backend, the block
+            size or a quantized model, and measure its effect on throughput and
+            output quality.
+          </li>
+        </ul>
+
         <h2>Schedule</h2>
         <p>
           Lectures run for 130 minutes (Parts I–II 65 minutes, Parts III–IV 65
