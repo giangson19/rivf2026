@@ -1198,6 +1198,38 @@ h4 > a {
   line-height: 1.5;
 }
 
+/* The talk (title and abstract) is set apart from the biography above it: a
+   tinted block with a blue edge, the same device as .status-notice, so a long
+   abstract does not read as more of the bio. */
+.keynote-talk {
+  margin-top: 20px;
+  padding: 14px 18px 4px;
+  background: var(--surface-blue);
+  border-left: 4px solid var(--brand-blue);
+  border-radius: var(--card-radius);
+}
+
+.text-page .keynote-talk p {
+  margin: 0 0 12px;
+}
+
+.text-page .keynote-talk .keynote-talk-label {
+  margin: 0 0 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-blue-dark);
+}
+
+.text-page .keynote-talk .keynote-talk-title {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-strong);
+}
+
 @media only screen and (max-width: 600px) {
   .content-box.keynote {
     flex-direction: column;
