@@ -118,6 +118,7 @@ function loadComponents() {
     "special-sessions.html": "Program",
     "tutorials.html": "Program",
     "accepted-papers.html": "Program",
+    "accepted-papers-map.html": "Program",
     "session-chair-guidelines.html": "Program",
     "venue.html": "Venue/Travel",
     "accommodation.html": "Venue/Travel",

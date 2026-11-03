@@ -1969,3 +1969,311 @@ h4 > a {
     font-size: 10px;
   }
 }
+
+/* Interactive map of the accepted papers. The `*` reset sets font-size and
+   colour on every element, so each piece of text below sizes and colours
+   itself, and the rules are scoped to .paper-map so they cannot leak. */
+.text-page .paper-map ul {
+  margin: 0;
+  list-style: none;
+}
+
+.text-page .paper-map li {
+  padding: 0;
+}
+
+.text-page .paper-map p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.paper-map-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 4px 0 14px;
+}
+
+.paper-map-seg {
+  display: inline-flex;
+  padding: 3px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+}
+
+.paper-map-seg button {
+  padding: 7px 13px;
+  font-size: 14px;
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.paper-map-seg button[aria-pressed="true"] {
+  font-weight: 700;
+  color: var(--brand-blue);
+  background: var(--surface-blue);
+}
+
+.paper-map-search {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+
+.paper-map-search svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  stroke: var(--text-muted);
+}
+
+.paper-map-search input {
+  width: 100%;
+  padding: 9px 12px 9px 36px;
+  font-size: 15px;
+  color: var(--text-strong);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  outline: none;
+}
+
+.paper-map-search input:focus {
+  border-color: var(--brand-blue);
+  box-shadow: 0 0 0 3px var(--surface-blue);
+}
+
+.paper-map-count {
+  min-width: 84px;
+  font-size: 14px;
+  color: var(--text-muted);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-map #map {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  touch-action: manipulation;
+}
+
+.paper-map #sv {
+  display: block;
+  width: 100%;
+}
+
+.paper-map #tip {
+  position: absolute;
+  display: none;
+  max-width: 300px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  pointer-events: none;
+}
+
+.paper-map #tip div {
+  font-size: 13px;
+}
+
+.paper-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+}
+
+.paper-map .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  font-size: 13px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.paper-map .chip[aria-pressed="true"] {
+  color: var(--text-strong);
+  border-color: var(--brand-blue);
+}
+
+.paper-map .chip.dim {
+  opacity: 0.45;
+}
+
+.paper-map .chip .n {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-map .sw {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.paper-map #det {
+  min-height: 56px;
+  margin: 14px 0 0;
+  padding: 16px 18px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+}
+
+.paper-map .hint {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.paper-map .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+
+.paper-map .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+}
+
+.text-page .paper-map .ptitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-strong);
+}
+
+.paper-map .auth {
+  margin: 10px 0 0;
+}
+
+.text-page .paper-map .names {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-strong);
+}
+
+.paper-map .auth sup {
+  margin-left: 1px;
+  font-size: 10px;
+  color: var(--brand-blue);
+}
+
+.text-page .paper-map .affs {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.paper-map .affs li {
+  font-size: inherit;
+  color: inherit;
+}
+
+.paper-map .affs sup {
+  margin-right: 4px;
+}
+
+.paper-map .near {
+  margin: 16px 0 0;
+}
+
+.text-page .paper-map .near > p {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.paper-map .near button {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  width: 100%;
+  padding: 7px 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+  color: var(--text-strong);
+  background: transparent;
+  border: 0;
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.paper-map .near button:hover {
+  background: var(--surface-blue);
+}
+
+.paper-map .near button span {
+  font-size: inherit;
+  color: inherit;
+}
+
+.paper-map .near .na {
+  display: block;
+  margin-top: 1px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.paper-map .x {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  line-height: 1;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.paper-map button:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+/* SVG labels: the `*` reset would otherwise force them to 16px. */
+.paper-map #sv text {
+  font-size: 12px;
+}
+
+@media only screen and (max-width: 600px) {
+  .paper-map-count {
+    min-width: 0;
+  }
+}
