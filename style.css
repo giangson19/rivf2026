@@ -2267,6 +2267,84 @@ h4 > a {
   outline-offset: 2px;
 }
 
+.paper-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  font-size: 14px;
+  color: var(--brand-blue);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  cursor: pointer;
+}
+
+.paper-map-btn:hover {
+  background: var(--surface-blue);
+}
+
+.paper-map-btn i {
+  font-size: 16px;
+  color: inherit;
+}
+
+.paper-map-zoom {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 4px;
+}
+
+.paper-map-zoom button {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--text-strong);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+}
+
+.paper-map-zoom button.paper-map-reset {
+  font-size: 13px;
+}
+
+.paper-map-zoom button:hover:not(:disabled) {
+  color: var(--brand-blue);
+  background: var(--surface-blue);
+}
+
+.paper-map-zoom button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Author names and affiliations that search the map when clicked: they keep
+   the surrounding text's size and colour and show the affordance on hover. */
+.paper-map .link {
+  padding: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.paper-map .link:hover,
+.paper-map .link:focus-visible {
+  color: var(--brand-blue);
+  text-decoration: underline;
+}
+
 /* SVG labels: the `*` reset would otherwise force them to 16px. */
 .paper-map #sv text {
   font-size: 12px;

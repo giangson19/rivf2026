@@ -9,7 +9,7 @@
       type="image/webp"
       href="images/gallery/vinuni_favicon.webp"
     />
-    <link rel="stylesheet" href="style.css?v=20261103-map2" />
+    <link rel="stylesheet" href="style.css?v=20261104-map3" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -54,11 +54,19 @@
               <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
               <input id="q" type="search" />
             </label>
+            <button type="button" class="paper-map-btn" id="rnd">
+              <i class="bx bx-shuffle" aria-hidden="true"></i> Random paper
+            </button>
             <span class="paper-map-count" id="cnt" aria-live="polite"></span>
           </div>
 
           <div id="map">
             <svg id="sv" role="img"></svg>
+            <div class="paper-map-zoom" role="group" aria-label="Zoom">
+              <button type="button" id="zin" aria-label="Zoom in">+</button>
+              <button type="button" id="zout" aria-label="Zoom out">−</button>
+              <button type="button" id="zreset" class="paper-map-reset">Reset</button>
+            </div>
             <div id="tip"></div>
           </div>
           <div class="paper-map-legend" id="leg"></div>
@@ -92,6 +100,6 @@
     </main>
 
     <div id="footer"></div>
-    <script src="accepted-papers-map.js?v=20261103-map2"></script>
+    <script src="accepted-papers-map.js?v=20261104-map3"></script>
   </body>
 </html>
