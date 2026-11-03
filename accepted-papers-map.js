@@ -341,15 +341,22 @@ function build(){
     if(firstBuild&&!matchMedia('(prefers-reduced-motion: reduce)').matches){c.style.opacity=0;c.style.transition='opacity .5s ease '+(Math.round(sx(d[3])/W*500))+'ms';}
     return c;});
   ring=el('circle',sv,{fill:'none','stroke-width':2,r:10});ring.style.stroke='var(--text-strong)';ring.style.display='none';
-  const placed=[];
+  const placed=[{x:W-86,y:32,w:172}]; // keep labels out from under the zoom buttons
   const order=T.en.TN.map((n,t)=>t).sort((a,b)=>D.filter(d=>d[2]===b).length-D.filter(d=>d[2]===a).length);
   labs=[];
   order.forEach(t=>{const n=T.en.TN[t],pts=D.filter(d=>d[2]===t);const g=el('g',gL);g.style.pointerEvents='none';g.style.transition='opacity .15s';
     const r=el('rect',g,{height:22,rx:11,'stroke-width':1});r.style.fill='var(--surface)';r.style.stroke='var(--line)';r.setAttribute('fill-opacity','.85');
     const tx=el('text',g,{'font-size':W<560?11:12,'font-weight':600,'text-anchor':'middle','dominant-baseline':'central'});tx.style.fontSize=(W<560?11:12)+'px';tx.textContent=n;tx.style.fill='var(--text-strong)';
     const w=(tx.getComputedTextLength?tx.getComputedTextLength():n.length*6.5)+20;
-    const x0=sx(med(pts.map(d=>d[3]))),y0=sy(med(pts.map(d=>d[4])))-18;
-    let y=null,x=x0;const cands=W<560?[[0,0],[0,-26],[0,26]]:[[0,0],[0,-26],[0,26],[-60,0],[60,0],[0,-52],[0,52],[-60,-26],[60,26],[60,-26],[-60,26],[0,-78],[0,78],[-110,0],[110,0],[-110,-26],[110,-26]];for(const [dx,dy] of cands){const xx=Math.max(w/2+6,Math.min(W-w/2-6,x0+dx)),yy=Math.max(16,Math.min(H-16,y0+dy));if(!placed.some(b=>Math.abs(b.x-xx)<(b.w+w)/2+4&&Math.abs(b.y-yy)<26)){y=yy;x=xx;break;}}
+    const x0=sx(med(pts.map(d=>d[3]))),y0=sy(med(pts.map(d=>d[4])));
+    // Try positions around the cluster and keep the one that hides the fewest dots, staying close to the cluster.
+    let y=null,x=x0,best=Infinity;const reach=W<560?50:Math.min(140,W/3),up=W<560?40:90;
+    for(let dy=-up;dy<=up;dy+=10)for(let dx=-reach;dx<=reach;dx+=W<560?10:20){
+      const xx=Math.max(w/2+6,Math.min(W-w/2-6,x0+dx)),yy=Math.max(16,Math.min(H-16,y0+dy));
+      if(placed.some(b=>Math.abs(b.x-xx)<(b.w+w)/2+4&&Math.abs(b.y-yy)<26))continue;
+      const covered=D.filter(d=>Math.abs(sx(d[3])-xx)<w/2+5&&Math.abs(sy(d[4])-yy)<16).length;
+      const cost=covered*10+Math.hypot(dx,dy)*0.15;
+      if(cost<best){best=cost;x=xx;y=yy;}}
     if(y===null){g.remove();labs[t]=null;return;}
     placed.push({x,y,w});labPos[t]={x,y,w};
     tx.setAttribute('x',x);tx.setAttribute('y',y);r.setAttribute('x',x-w/2);r.setAttribute('y',y-11);r.setAttribute('width',w);labs[t]=g;});
@@ -385,6 +392,9 @@ function detail(){
   det.querySelectorAll('.near button').forEach(b=>b.onclick=()=>{sel=+b.dataset.j;reveal(sel);render();});
 }
 
+// Whether topic label t sits over paper i.
+function covers(t,i){if(i<0||!labPos[t])return false;const p=labPos[t];
+  return Math.abs(sx(D[i][3])-(p.x*vk+vx))<p.w/2+6&&Math.abs(sy(D[i][4])-(p.y*vk+vy))<17;}
 function drawSel(){
   gE.innerHTML='';
   if(sel<0){ring.style.display='none';return;}
@@ -400,7 +410,9 @@ function place(){
   labs.forEach((g,t)=>{if(!g)return;const p=labPos[t],x=p.x*vk+vx,y=p.y*vk+vy;
     g.querySelector('text').setAttribute('x',x);g.querySelector('text').setAttribute('y',y);
     g.querySelector('rect').setAttribute('x',x-p.w/2);g.querySelector('rect').setAttribute('y',y-11);
-    g.style.visibility=(x-p.w/2<2||x+p.w/2>W-2||y<13||y>H-13)?'hidden':'';});
+    // On a phone the labels crowd the small map, so they only show once zoomed in.
+    g.style.visibility=((W<560&&vk<2)||x-p.w/2<2||x+p.w/2>W-2||y<13||y>H-13)?'hidden':'';
+    if(mode==='t')g.style.opacity=(t===hovLab||covers(t,sel)||covers(t,hov))?0.06:(focus===null||TG[t]===focus)?1:0.12;});
   grat.setAttribute('patternTransform','translate('+vx+' '+vy+') scale('+vk+')');
   mapEl.style.touchAction=vk>1?'none':'manipulation';
   document.getElementById('zin').disabled=vk>=8;
@@ -430,7 +442,7 @@ function render(){
     dots[i].setAttribute('fill',c);dots[i].setAttribute('r',((W<560?4:4.5)+(i===hov?2:(m&&hl?1:0)))*zr());
     if(dots[i].style.opacity!=='0')dots[i].style.opacity=m?0.95:0.1;
     halos[i].setAttribute('fill',c);halos[i].style.opacity=m?ha*(hl?1.6:1):0;});
-  labs.forEach((g,t)=>{if(!g)return;g.style.display=mode==='t'?'':'none';g.style.opacity=t===hovLab?0.06:(focus===null||TG[t]===focus)?1:0.12;});
+  labs.forEach((g,t)=>{if(!g)return;g.style.display=mode==='t'?'':'none';g.style.opacity=(t===hovLab||covers(t,sel)||covers(t,hov))?0.06:(focus===null||TG[t]===focus)?1:0.12;});
   drawSel();
   document.getElementById('cnt').textContent=hl?n+' / 298 '+t('papers'):'298 '+t('papers');
   legend();detail();
@@ -486,4 +498,7 @@ function applyText(){
   sv.setAttribute('aria-label',t('map'));
 }
 applyText();
-(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(build);
+// Draw the map straight away rather than waiting for web fonts, which can be slow or blocked on a phone;
+// redraw once they arrive so the label widths are measured in the final font.
+build();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(!drag&&vk===1)build();});
