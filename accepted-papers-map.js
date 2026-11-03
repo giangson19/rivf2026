@@ -308,7 +308,7 @@ const KF=["AI Foundations and Big Data", "AI Applications", "Communications, Net
 const LIGHT=['#2A78D6','#E5622E','#169F70','#D99400','#D85E8C','#3D8B2A','#6250D6','#D64545'];
 const NS='http://www.w3.org/2000/svg';
 const sv=document.getElementById('sv'),tip=document.getElementById('tip'),mapEl=document.getElementById('map'),det=document.getElementById('det');
-let mode='t',focus=null,q='',hov=-1,sel=-1,W=680,H=500,P=28,C=LIGHT,dots=[],halos=[],labs=[],labPos=[],gE,ring,grat,hr=22,firstBuild=true;
+let mode='t',focus=null,q='',hov=-1,sel=-1,W=680,H=500,P=28,C=LIGHT,dots=[],halos=[],labs=[],labPos=[],hovLab=-1,gE,ring,grat,hr=22,firstBuild=true;
 let vk=1,vx=0,vy=0,drag=null,dragged=false;
 const trk=i=>i>=8?8:i;
 const grp=d=>mode==='t'?TG[d[2]]:trk(d[1]);
@@ -344,8 +344,8 @@ function build(){
   const placed=[];
   const order=T.en.TN.map((n,t)=>t).sort((a,b)=>D.filter(d=>d[2]===b).length-D.filter(d=>d[2]===a).length);
   labs=[];
-  order.forEach(t=>{const n=T.en.TN[t],pts=D.filter(d=>d[2]===t);const g=el('g',gL);g.style.pointerEvents='none';
-    const r=el('rect',g,{height:22,rx:11,'stroke-width':1});r.style.fill='var(--surface)';r.style.stroke='var(--line)';r.setAttribute('fill-opacity','.94');
+  order.forEach(t=>{const n=T.en.TN[t],pts=D.filter(d=>d[2]===t);const g=el('g',gL);g.style.pointerEvents='none';g.style.transition='opacity .15s';
+    const r=el('rect',g,{height:22,rx:11,'stroke-width':1});r.style.fill='var(--surface)';r.style.stroke='var(--line)';r.setAttribute('fill-opacity','.85');
     const tx=el('text',g,{'font-size':W<560?11:12,'font-weight':600,'text-anchor':'middle','dominant-baseline':'central'});tx.style.fontSize=(W<560?11:12)+'px';tx.textContent=n;tx.style.fill='var(--text-strong)';
     const w=(tx.getComputedTextLength?tx.getComputedTextLength():n.length*6.5)+20;
     const x0=sx(med(pts.map(d=>d[3]))),y0=sy(med(pts.map(d=>d[4])))-18;
@@ -430,12 +430,16 @@ function render(){
     dots[i].setAttribute('fill',c);dots[i].setAttribute('r',((W<560?4:4.5)+(i===hov?2:(m&&hl?1:0)))*zr());
     if(dots[i].style.opacity!=='0')dots[i].style.opacity=m?0.95:0.1;
     halos[i].setAttribute('fill',c);halos[i].style.opacity=m?ha*(hl?1.6:1):0;});
-  labs.forEach((g,t)=>{if(!g)return;g.style.display=mode==='t'?'':'none';g.style.opacity=(focus===null||TG[t]===focus)?1:0.12;});
+  labs.forEach((g,t)=>{if(!g)return;g.style.display=mode==='t'?'':'none';g.style.opacity=t===hovLab?0.06:(focus===null||TG[t]===focus)?1:0.12;});
   drawSel();
   document.getElementById('cnt').textContent=hl?n+' / 298 '+t('papers'):'298 '+t('papers');
   legend();detail();
 }
 
+// The topic label under the cursor, if any: it fades so the dots beneath can be seen and clicked.
+function labelAt(e){const [mx,my]=svPoint(e);let f=-1;
+  labs.forEach((g,t)=>{if(!g||g.style.display==='none'||g.style.visibility==='hidden')return;const p=labPos[t],x=p.x*vk+vx,y=p.y*vk+vy;
+    if(Math.abs(mx-x)<=p.w/2+4&&Math.abs(my-y)<=15)f=t;});return f;}
 function near(e){const r=sv.getBoundingClientRect();const mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*H/r.height;
   let b=-1,bd=(e.pointerType==='touch'?22:14)**2;D.forEach((d,i)=>{if(!ok(d))return;const dx=sx(d[3])-mx,dy=sy(d[4])-my,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;b=i;}});return b;}
 
@@ -449,7 +453,7 @@ sv.addEventListener('pointermove',e=>{
     if(!dragged){if(Math.hypot(dx,dy)<5)return;dragged=true;sv.setPointerCapture(e.pointerId);tip.style.display='none';sv.style.cursor='grabbing';}
     vx=drag.vx+dx*k;vy=drag.vy+dy*k;clampView();place();return;}
   if(e.pointerType!=='mouse')return;
-  const b=near(e);if(b!==hov){hov=b;render();}
+  const lh=labelAt(e),b=near(e);if(b!==hov||lh!==hovLab){hov=b;hovLab=lh;render();}
   sv.style.cursor=b<0?(vk>1?'grab':'default'):'pointer';
   if(b<0){tip.style.display='none';return;}
   const d=D[b],r=mapEl.clientWidth/W;
@@ -459,7 +463,7 @@ sv.addEventListener('pointermove',e=>{
   if(L+300>mapEl.clientWidth)L=Math.max(6,sx(d[3])*r-314);
   if(T+tip.offsetHeight>mapEl.clientHeight)T=Math.max(6,sy(d[4])*r-tip.offsetHeight-14);
   tip.style.left=L+'px';tip.style.top=T+'px';});
-sv.addEventListener('pointerleave',()=>{hov=-1;tip.style.display='none';render();});
+sv.addEventListener('pointerleave',()=>{hov=-1;hovLab=-1;tip.style.display='none';render();});
 sv.addEventListener('click',e=>{if(dragged){dragged=false;return;}sel=near(e);tip.style.display='none';render();
   if(sel>=0&&e.pointerType!=='mouse'){const r=det.getBoundingClientRect();if(r.top>innerHeight-80)det.scrollIntoView({behavior:'smooth',block:'nearest'});}});
 sv.addEventListener('dblclick',e=>{const [x,y]=svPoint(e);zoomAt(2,x,y);});
