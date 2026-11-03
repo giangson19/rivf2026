@@ -44,6 +44,7 @@ function loadComponents() {
                     <li><a href="keynote-speakers.html">Keynote Speakers</a></li>
                     <li><a href="special-sessions.html">Special Sessions</a></li>
                     <li><a href="tutorials.html">Tutorials</a></li>
+                    <li><a href="accepted-papers.html">Accepted Papers</a></li>
                     <li><a href="session-chair-guidelines.html">Session Chair Guidelines</a></li>
                 </ul>
             </li>
@@ -116,6 +117,7 @@ function loadComponents() {
     "keynote-speakers.html": "Program",
     "special-sessions.html": "Program",
     "tutorials.html": "Program",
+    "accepted-papers.html": "Program",
     "session-chair-guidelines.html": "Program",
     "venue.html": "Venue/Travel",
     "accommodation.html": "Venue/Travel",

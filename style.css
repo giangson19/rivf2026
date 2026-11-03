@@ -996,6 +996,48 @@ h4 > a {
   margin-right: 0;
 }
 
+/* Accepted papers: title over authors, one paper per row, with a hairline
+   between rows like the rule under each news item. The `*` reset sets
+   font-size on every element, so both spans size themselves. */
+.text-page .paper-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.text-page .paper-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.text-page .paper-list li:first-child {
+  padding-top: 4px;
+}
+
+.text-page .paper-list li:last-child {
+  padding-bottom: 4px;
+  border-bottom: 0;
+}
+
+.paper-title,
+.paper-authors {
+  display: block;
+}
+
+.paper-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text-strong);
+}
+
+.paper-authors {
+  margin-top: 3px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
 /* Tutorial schedule: four columns, one of them a long description, so the
    cells wrap and .table-scroll pans on narrow screens. */
 .schedule-table {
