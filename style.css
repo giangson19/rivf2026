@@ -2038,7 +2038,7 @@ h4 > a {
 .paper-map-search input {
   width: 100%;
   padding: 9px 12px 9px 36px;
-  font-size: 15px;
+  font-size: 14px;
   color: var(--text-strong);
   background: var(--surface);
   border: 1px solid var(--line);
@@ -2168,9 +2168,9 @@ h4 > a {
 }
 
 .text-page .paper-map .ptitle {
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.45;
   color: var(--text-strong);
 }
 
@@ -2179,9 +2179,9 @@ h4 > a {
 }
 
 .text-page .paper-map .names {
-  font-size: 0.95rem;
-  line-height: 1.55;
-  color: var(--text-strong);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
 }
 
 .paper-map .auth sup {
@@ -2192,7 +2192,7 @@ h4 > a {
 
 .text-page .paper-map .affs {
   margin: 6px 0 0;
-  font-size: 0.85rem;
+  font-size: 13px;
   line-height: 1.5;
   color: var(--text-muted);
 }
