@@ -35,7 +35,7 @@ function loadComponents() {
                     <li><a href="call-for-tutorials.html">Call for Tutorials</a></li>
                     <li><a href="call-for-doctoral-consortium.html">Doctoral Consortium</a></li>
                     <!-- <li><a href="presentation-guidelines.html">Presentation Guidelines</a></li> -->
-                    <!-- <li><a href="camera-ready.html">Camera-Ready Submission</a></li> -->
+                    <li><a href="camera-ready.html">Camera-Ready Submission</a></li>
                 </ul>
             </li>
             <li><a href="program.html">Program</a>
