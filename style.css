@@ -1285,15 +1285,16 @@ h4 > a {
 }
 
 /* Committee / member cards */
+/* Flex rather than grid so a short last row (one or two people) sits in the
+   middle of the box instead of hanging at the left. */
 .text-page .member-grid {
   list-style: none;
   padding: 0;
   margin: 8px 0 4px 0;
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 220px));
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  justify-items: center;
   gap: 22px 16px;
 }
 
@@ -1303,6 +1304,8 @@ h4 > a {
   align-items: center;
   text-align: center;
   padding: 4px;
+  flex: 0 1 220px;
+  min-width: 170px;
 }
 
 .member-avatar {
