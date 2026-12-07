@@ -10,7 +10,7 @@ function loadComponents() {
     const preload = document.createElement("link");
     preload.rel = "preload";
     preload.as = "image";
-    preload.href = "images/cover/banner.jpg";
+    preload.href = "images/cover/banner.webp";
     preload.setAttribute("fetchpriority", "high");
     preload.dataset.preload = "cover-banner";
     document.head.appendChild(preload);
@@ -87,7 +87,7 @@ function loadComponents() {
           : `<span class="cover-banner-link">`
       }
         <img
-          src="images/cover/banner.jpg"
+          src="images/cover/banner.webp"
           width="9600"
           height="2500"
           loading="eager"

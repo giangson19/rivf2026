@@ -2363,35 +2363,42 @@ h4 > a {
 
 /* Viewers for the program PDFs (program.html). */
 
-/* A single document link: an icon, the title, and its format beside it. */
+/* A single document link: an icon, the title, and its format beside it,
+   all centred on one line. */
 .text-page .doc-link {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 10px;
+  gap: 4px 12px;
   margin: 4px 0 0;
+  line-height: 1.3;
 }
 
 .doc-link a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-weight: 600;
+  line-height: 1.3;
   text-decoration: none;
+}
+
+.doc-link a i {
+  display: block;
+  font-size: 22px;
+  line-height: 1;
+  color: #dc2626;
 }
 
 .doc-link a span {
   text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.doc-link a i {
-  font-size: 22px;
-  color: #dc2626;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
 .doc-meta {
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.3;
   color: var(--text-muted);
 }
 
