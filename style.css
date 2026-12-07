@@ -2360,3 +2360,174 @@ h4 > a {
     min-width: 0;
   }
 }
+
+/* Viewers for the program PDFs (program.html). */
+
+/* A single document link: an icon, the title, and its format beside it. */
+.text-page .doc-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 4px 0 0;
+}
+
+.doc-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.doc-link a span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-link a i {
+  font-size: 22px;
+  color: #dc2626;
+}
+
+.doc-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Both viewers sit on the same soft panel, with the same controls under. */
+.viewer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 16px 0 4px;
+  padding: 24px 16px 16px;
+  border-radius: var(--card-radius);
+  background: radial-gradient(
+    120% 90% at 50% 0%,
+    var(--surface-blue) 0%,
+    var(--surface-subtle) 70%
+  );
+  border: 1px solid var(--line-soft);
+  outline: none;
+  overflow: hidden;
+}
+
+.viewer:focus-visible {
+  box-shadow: 0 0 0 2px var(--brand-blue);
+}
+
+.viewer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.viewer-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--brand-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  transition: background-color 0.15s ease;
+}
+
+.viewer-btn i {
+  font-size: 24px;
+  color: inherit;
+}
+
+.viewer-btn:hover:not(:disabled),
+.viewer-btn:focus-visible {
+  background: var(--surface-blue);
+}
+
+.viewer-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.viewer-label {
+  min-width: 140px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-page .viewer-hint {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Program at a glance: one day at a time, the whole page in view. */
+.glance-frame {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  aspect-ratio: 2400 / 1697;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.08),
+    0 10px 28px rgba(15, 23, 42, 0.14);
+}
+
+.glance-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.glance-frame img.is-current {
+  opacity: 1;
+}
+
+/* Tentative program: the library lays the pages out inside the stage; the
+   stage slides while the book is closed. */
+.flipbook-stage {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  transition: transform 0.6s ease;
+}
+
+.flipbook-sheet {
+  background: #fff;
+  overflow: hidden;
+}
+
+.flipbook-sheet img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+
+@media only screen and (max-width: 768px) {
+  .viewer {
+    padding: 16px 8px 12px;
+  }
+  .viewer-label {
+    min-width: 0;
+    font-size: 13px;
+  }
+}

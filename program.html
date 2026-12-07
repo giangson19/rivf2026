@@ -9,7 +9,7 @@
       type="image/webp"
       href="images/gallery/vinuni_favicon.webp"
     />
-    <link rel="stylesheet" href="style.css?v=20261122-grid2" />
+    <link rel="stylesheet" href="style.css?v=20261207-flip" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,6 +21,13 @@
       rel="stylesheet"
     />
     <script src="scripts.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"
+      integrity="sha384-L4eWrYFdqQ+LoGA0MMuqLqzV13x7SKkQaqacy4MED8e815dS37tTKlO/6xBEUpZW"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="program-flipbook.js?v=20261207-flip4" defer></script>
   </head>
   <body>
     <div id="header"></div>
@@ -38,34 +45,91 @@
         <div class="content-box">
           <h3>Program at a Glance</h3>
           <p>
-            The tentative program is now available. All times are local
-            (ICT, UTC+7), and the program is subject to change.
+            The tentative program is now available. All times are local (ICT,
+            UTC+7), and the program is subject to change.
           </p>
-          <ul>
-            <li>
-              <a href="files/RIVF2026-Program-at-a-Glance.pdf" target="_blank" rel="noopener"
-                >RIVF 2026 Program at a Glance</a
-              >
-              – the three days by time and room (PDF, 3 pages)
-            </li>
-          </ul>
+          <p class="doc-link">
+            <a href="files/RIVF2026-Program-at-a-Glance.pdf" target="_blank" rel="noopener">
+              <i class="bx bxs-file-pdf" aria-hidden="true"></i><span>RIVF 2026 Program at a Glance</span>
+            </a>
+            <span class="doc-meta">PDF · 3 pages</span>
+          </p>
+          <div class="viewer glance" tabindex="0" aria-label="Program at a Glance, one day at a time">
+            <div class="glance-frame">
+              <img
+                src="images/program/glance/p-1.webp"
+                width="2400"
+                height="1697"
+                loading="lazy"
+                data-day="Friday, 18 December"
+                data-short="Fri, 18 Dec"
+                alt="Program at a Glance, Friday, 18 December: tutorials, workshops and special sessions by time and room"
+              />
+              <img
+                src="images/program/glance/p-2.webp"
+                width="2400"
+                height="1697"
+                loading="lazy"
+                data-day="Saturday, 19 December"
+                data-short="Sat, 19 Dec"
+                alt="Program at a Glance, Saturday, 19 December: keynotes, oral and poster sessions by time and room"
+              />
+              <img
+                src="images/program/glance/p-3.webp"
+                width="2400"
+                height="1697"
+                loading="lazy"
+                data-day="Sunday, 20 December"
+                data-short="Sun, 20 Dec"
+                alt="Program at a Glance, Sunday, 20 December: keynote, oral and poster sessions by time and room"
+              />
+            </div>
+            <div class="viewer-controls">
+              <button type="button" class="viewer-btn" data-act="prev" aria-label="Previous day">
+                <i class="bx bx-chevron-left"></i>
+              </button>
+              <span class="viewer-label" aria-live="polite"></span>
+              <button type="button" class="viewer-btn" data-act="next" aria-label="Next day">
+                <i class="bx bx-chevron-right"></i>
+              </button>
+            </div>
+          </div>
         </div>
 
         <div class="content-box">
-          <h3>Program Book &amp; Technical Program</h3>
+          <h3>Technical Program</h3>
           <p>
             The tentative technical program lists every session with its room,
             and every paper with its authors and presentation time.
           </p>
-          <ul>
-            <li>
-              <a href="files/RIVF2026-Tentative-Program.pdf" target="_blank" rel="noopener"
-                >RIVF 2026 Tentative Program</a
-              >
-              – sessions, papers and keynotes (PDF, 38 pages)
-            </li>
-            <li>RIVF 2026 Program Book – To be announced</li>
-          </ul>
+          <p class="doc-link">
+            <a href="files/RIVF2026-Tentative-Program.pdf" target="_blank" rel="noopener">
+              <i class="bx bxs-file-pdf" aria-hidden="true"></i><span>RIVF 2026 Tentative Program</span>
+            </a>
+            <span class="doc-meta">PDF · 38 pages</span>
+          </p>
+          <div
+            class="viewer flipbook"
+            tabindex="0"
+            aria-label="Tentative Program, turn the pages with the arrows"
+            data-src="images/program/tentative/p-%02d.webp"
+            data-count="38"
+            data-width="1400"
+            data-height="1981"
+            data-max-width="400"
+          >
+            <div class="flipbook-stage"></div>
+            <div class="viewer-controls">
+              <button type="button" class="viewer-btn" data-act="prev" aria-label="Previous page">
+                <i class="bx bx-chevron-left"></i>
+              </button>
+              <span class="viewer-label" aria-live="polite"></span>
+              <button type="button" class="viewer-btn" data-act="next" aria-label="Next page">
+                <i class="bx bx-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+          <p class="viewer-hint">Drag a page corner, or use the arrows, to turn the pages.</p>
         </div>
 
         <div class="content-box">
