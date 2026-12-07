@@ -57,7 +57,7 @@ function loadComponents() {
                     <li><a href="information.html">Information</a></li>
                 </ul>
             </li>
-            <li><a href="call-for-papers.html" class="link-btn">Submit Paper</a></li>
+            <li><a href="program.html" class="link-btn">Program</a></li>
         </ul>
     </nav>
     </header>
@@ -128,7 +128,7 @@ function loadComponents() {
   document.querySelectorAll("nav ul.main__ul > li").forEach((li) => {
     const topLink = li.querySelector(":scope > a");
     if (!topLink) return;
-    if (topLink.classList.contains("link-btn")) return; // skip Submit Paper CTA
+    if (topLink.classList.contains("link-btn")) return; // skip the Program CTA button
     const href = (topLink.getAttribute("href") || "").split("/").pop();
     const label = topLink.textContent.trim();
     if (href === path || (groupLabel && label === groupLabel)) {

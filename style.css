@@ -2535,7 +2535,9 @@ h4 > a {
   background: linear-gradient(to right, rgba(15, 23, 42, 0.12), transparent);
 }
 
-.flipbook-sheet[data-density="hard"]::after {
+/* No shade beside the covers, which stand alone. */
+.flipbook-sheet:first-child::after,
+.flipbook-sheet:last-child::after {
   display: none;
 }
 

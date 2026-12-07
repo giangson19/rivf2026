@@ -94,7 +94,6 @@
     for (var i = 1; i <= count; i++) {
       var page = document.createElement("div");
       page.className = "flipbook-sheet";
-      if (i === 1 || i === count) page.dataset.density = "hard";
       var img = document.createElement("img");
       img.alt = "Page " + i + " of " + count;
       img.decoding = "async";
@@ -146,7 +145,8 @@
       showCover: true,
       usePortrait: true,
       mobileScrollSupport: true,
-      maxShadowOpacity: 0.35,
+      // No moving shadows: they read as a grey band sweeping across the page.
+      drawShadow: false,
       flippingTime: 650,
     });
     book.loadFromHTML(pages);
@@ -226,7 +226,12 @@
         centre(false);
       }
     });
+    // Only a change of width can move the book; phones fire resize when the
+    // address bar shows or hides, which must not slide it.
+    var lastWidth = window.innerWidth;
     window.addEventListener("resize", function () {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
       centre(false);
     });
     refresh();
