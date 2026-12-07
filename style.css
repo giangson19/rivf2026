@@ -2505,12 +2505,38 @@ h4 > a {
   width: 100%;
   max-width: 800px;
   margin: 0 auto;
-  transition: transform 0.6s ease;
+  transition: transform 0.42s cubic-bezier(0.25, 0.8, 0.3, 1);
+  will-change: transform;
 }
 
 .flipbook-sheet {
   background: #fff;
   overflow: hidden;
+}
+
+/* A soft shade along the spine, so two open pages read as one book. */
+.flipbook-sheet.--left::after,
+.flipbook-sheet.--right::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 7%;
+  pointer-events: none;
+}
+
+.flipbook-sheet.--left::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent);
+}
+
+.flipbook-sheet.--right::after {
+  left: 0;
+  background: linear-gradient(to right, rgba(15, 23, 42, 0.12), transparent);
+}
+
+.flipbook-sheet[data-density="hard"]::after {
+  display: none;
 }
 
 .flipbook-sheet img {

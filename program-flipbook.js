@@ -107,10 +107,31 @@
     }
 
     // Load the pages around the open spread, a few ahead of the reader.
-    function loadAround(i) {
-      for (var k = Math.max(0, i - 2); k < Math.min(count, i + 6); k++) {
-        if (!imgs[k].getAttribute("src")) imgs[k].src = imgs[k].dataset.src;
+    function load(k) {
+      if (k >= 0 && k < count && !imgs[k].getAttribute("src")) {
+        imgs[k].src = imgs[k].dataset.src;
       }
+    }
+    function loadAround(i) {
+      for (var k = i - 2; k < i + 8; k++) load(k);
+    }
+    // Resolve once the given pages are decoded, or after a short wait at
+    // most, so a turn never shows a blank page and never waits long.
+    function ready(list) {
+      var jobs = list
+        .filter(function (k) {
+          return k >= 0 && k < count;
+        })
+        .map(function (k) {
+          load(k);
+          return imgs[k].decode ? imgs[k].decode().catch(function () {}) : null;
+        });
+      return Promise.race([Promise.all(jobs), wait(300)]);
+    }
+    function wait(ms) {
+      return new Promise(function (r) {
+        setTimeout(r, ms);
+      });
     }
     loadAround(0);
 
@@ -126,17 +147,41 @@
       usePortrait: true,
       mobileScrollSupport: true,
       maxShadowOpacity: 0.35,
-      flippingTime: 800,
+      flippingTime: 650,
     });
     book.loadFromHTML(pages);
 
+    // Buttons and arrow keys: get the next pages ready, and when the book
+    // is closed, slide it back first, so sliding and turning never run at
+    // the same time.
+    var busy = false;
+    function turn(dir) {
+      if (busy) return;
+      var i = book.getCurrentPageIndex();
+      var landscape = book.getOrientation() === "landscape";
+      if (dir > 0 && i >= count - 1) return;
+      if (dir < 0 && i <= 0) return;
+      busy = true;
+      var slide =
+        landscape &&
+        ((dir > 0 && i === 0) || (dir < 0 && count % 2 === 0 && i >= count - 1));
+      if (slide) stage.style.transform = "";
+      var next = dir > 0 ? [i + 1, i + 2, i + 3] : [i - 1, i - 2, i - 3];
+      Promise.all([ready(next), wait(slide ? 420 : 0)]).then(function () {
+        if (dir > 0) book.flipNext();
+        else book.flipPrev();
+        setTimeout(function () {
+          busy = false;
+        }, 120);
+      });
+    }
     var c = controls(
       box,
       function () {
-        book.flipPrev();
+        turn(-1);
       },
       function () {
-        book.flipNext();
+        turn(1);
       },
     );
 
@@ -174,9 +219,9 @@
     book.on("flip", refresh);
     book.on("changeOrientation", refresh);
     book.on("changeState", function (e) {
-      if (e.data === "user_fold" || e.data === "flipping") {
+      if (e.data === "user_fold") {
         centre(true);
-        loadAround(book.getCurrentPageIndex() + 2);
+        loadAround(book.getCurrentPageIndex());
       } else if (e.data === "read") {
         centre(false);
       }
