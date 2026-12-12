@@ -2566,3 +2566,58 @@ h4 > a {
     font-size: 13px;
   }
 }
+
+/* Workshop agendas: a time column that never wraps and a session column
+   (title, then the speakers in a smaller muted line) that does, so the
+   table fits a phone without panning. Breaks are shaded. */
+.text-page .agenda-table th,
+.text-page .agenda-table td {
+  white-space: normal;
+  vertical-align: top;
+  padding: 0.7rem 0.75rem;
+}
+.text-page .agenda-table td:first-child,
+.text-page .agenda-table th:first-child {
+  white-space: nowrap;
+  width: 1%;
+  font-variant-numeric: tabular-nums;
+}
+.text-page .agenda-table .who {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.text-page .agenda-table tr.is-break td {
+  background: #f1f5f9;
+  color: var(--text-muted);
+}
+
+/* Workshop posters: the full picture, linked to the full-size file. */
+.text-page .poster-figure {
+  display: block;
+  margin: 20px auto;
+}
+.text-page .poster-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+.text-page .poster-figure.--portrait {
+  max-width: 560px;
+}
+
+@media (max-width: 600px) {
+  .text-page .agenda-table th,
+  .text-page .agenda-table td {
+    padding: 0.6rem 0.5rem;
+    font-size: 14px;
+  }
+  .text-page .agenda-table .who {
+    font-size: 13px;
+  }
+}
